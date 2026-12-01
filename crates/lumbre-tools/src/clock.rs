@@ -1,6 +1,6 @@
 //! `clock.now`: the local time or date, read from the system clock.
 
-use chrono::{DateTime, Datelike, Local, TimeZone};
+use jiff::Zoned;
 use serde_json::{json, Value};
 
 use crate::{Context, Language, Output, Permission, Tool, ToolError};
@@ -36,12 +36,9 @@ const MONTHS_EN: [&str; 12] = [
     "December",
 ];
 
-pub(crate) fn describe<Tz: TimeZone>(now: &DateTime<Tz>, what: &str, language: Language) -> String
-where
-    Tz::Offset: std::fmt::Display,
-{
-    let weekday = now.weekday().num_days_from_monday() as usize;
-    let month = now.month0() as usize;
+pub(crate) fn describe(now: &Zoned, what: &str, language: Language) -> String {
+    let weekday = now.weekday().to_monday_zero_offset() as usize;
+    let month = (now.month() - 1) as usize;
     match (what, language) {
         ("date", Language::Es) => {
             format!("Hoy es {}, {} de {} de {}.", DAYS_ES[weekday], now.day(), MONTHS_ES[month], now.year())
@@ -49,8 +46,8 @@ where
         ("date", Language::En) => {
             format!("Today is {}, {} {}, {}.", DAYS_EN[weekday], MONTHS_EN[month], now.day(), now.year())
         }
-        (_, Language::Es) => format!("Son las {}.", now.format("%H:%M")),
-        (_, Language::En) => format!("It is {}.", now.format("%H:%M")),
+        (_, Language::Es) => format!("Son las {}.", now.strftime("%H:%M")),
+        (_, Language::En) => format!("It is {}.", now.strftime("%H:%M")),
     }
 }
 
@@ -74,20 +71,23 @@ impl Tool for Clock {
         if !matches!(what, "time" | "date") {
             return Err(ToolError::Arguments(format!("`what` must be `time` or `date`, not `{what}`")));
         }
-        let now = Local::now();
-        Ok(Output { text: describe(&now, what, context.language), data: json!({ "iso": now.to_rfc3339() }) })
+        let now = Zoned::now();
+        Ok(Output {
+            text: describe(&now, what, context.language),
+            data: json!({ "iso": now.timestamp().display_with_offset(now.offset()).to_string() }),
+        })
     }
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use chrono::Utc;
+    use jiff::{civil::date, Timestamp};
 
     #[test]
     fn phrasing_in_both_languages() {
         // Wednesday 11 November 2026, 09:05 UTC.
-        let moment = Utc.with_ymd_and_hms(2026, 11, 11, 9, 5, 0).unwrap();
+        let moment = date(2026, 11, 11).at(9, 5, 0, 0).in_tz("UTC").unwrap();
         assert_eq!(describe(&moment, "time", Language::Es), "Son las 09:05.");
         assert_eq!(describe(&moment, "time", Language::En), "It is 09:05.");
         assert_eq!(describe(&moment, "date", Language::Es), "Hoy es miércoles, 11 de noviembre de 2026.");
@@ -96,10 +96,10 @@ mod tests {
 
     #[test]
     fn the_tool_reads_the_real_clock() {
-        let before = Local::now();
+        let before = Zoned::now();
         let output = Clock.invoke(&json!({"what": "time"}), &Context::default()).unwrap();
-        let reported = DateTime::parse_from_rfc3339(output.data["iso"].as_str().unwrap()).unwrap();
-        assert!((reported.timestamp() - before.timestamp()).abs() <= 2);
+        let reported: Timestamp = output.data["iso"].as_str().unwrap().parse().unwrap();
+        assert!((reported.as_second() - before.timestamp().as_second()).abs() <= 2);
         assert!(Clock.invoke(&json!({"what": "weather"}), &Context::default()).is_err());
     }
 }
