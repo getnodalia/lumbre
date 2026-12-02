@@ -55,7 +55,7 @@ impl Capture {
 
 /// An uncompressed 24-bit BMP: trivial to write and every image tool reads it.
 fn write_bmp(path: &std::path::Path, image: &ColorImage) -> std::io::Result<()> {
-    let [width, height] = image.size;
+    let [width, height] = image.size();
     let row = (width * 3).div_ceil(4) * 4;
     let size = 54 + row * height;
     let mut out = Vec::with_capacity(size);
@@ -71,7 +71,7 @@ fn write_bmp(path: &std::path::Path, image: &ColorImage) -> std::io::Result<()> 
     out.extend_from_slice(&[0; 24]);
     // Rows are stored bottom-up, pixels as BGR.
     for y in (0..height).rev() {
-        for pixel in &image.pixels[y * width..(y + 1) * width] {
+        for pixel in &image.pixels()[y * width..(y + 1) * width] {
             out.extend_from_slice(&[pixel.b(), pixel.g(), pixel.r()]);
         }
         out.resize(out.len() + row - width * 3, 0);

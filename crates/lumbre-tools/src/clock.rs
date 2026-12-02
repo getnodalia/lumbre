@@ -1,6 +1,6 @@
 //! `clock.now`: the local time or date, read from the system clock.
 
-use jiff::Zoned;
+use jiff::ZonedDateTime;
 use serde_json::{json, Value};
 
 use crate::{Context, Language, Output, Permission, Tool, ToolError};
@@ -36,7 +36,7 @@ const MONTHS_EN: [&str; 12] = [
     "December",
 ];
 
-pub(crate) fn describe(now: &Zoned, what: &str, language: Language) -> String {
+pub(crate) fn describe(now: &ZonedDateTime, what: &str, language: Language) -> String {
     let weekday = now.weekday().to_monday_zero_offset() as usize;
     let month = (now.month() - 1) as usize;
     match (what, language) {
@@ -71,7 +71,7 @@ impl Tool for Clock {
         if !matches!(what, "time" | "date") {
             return Err(ToolError::Arguments(format!("`what` must be `time` or `date`, not `{what}`")));
         }
-        let now = Zoned::now();
+        let now = ZonedDateTime::now();
         Ok(Output {
             text: describe(&now, what, context.language),
             data: json!({ "iso": now.timestamp().display_with_offset(now.offset()).to_string() }),
@@ -96,7 +96,7 @@ mod tests {
 
     #[test]
     fn the_tool_reads_the_real_clock() {
-        let before = Zoned::now();
+        let before = ZonedDateTime::now();
         let output = Clock.invoke(&json!({"what": "time"}), &Context::default()).unwrap();
         let reported: Timestamp = output.data["iso"].as_str().unwrap().parse().unwrap();
         assert!((reported.as_second() - before.timestamp().as_second()).abs() <= 2);
