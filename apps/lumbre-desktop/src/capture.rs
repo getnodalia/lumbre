@@ -55,7 +55,7 @@ impl Capture {
 
 /// An uncompressed 24-bit BMP: trivial to write and every image tool reads it.
 fn write_bmp(path: &std::path::Path, image: &ColorImage) -> std::io::Result<()> {
-    let [width, height] = image.size();
+    let [width, height] = image.resolution();
     let row = (width * 3).div_ceil(4) * 4;
     let size = 54 + row * height;
     let mut out = Vec::with_capacity(size);
