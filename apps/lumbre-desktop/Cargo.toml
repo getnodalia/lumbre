@@ -15,9 +15,9 @@ path = "src/main.rs"
 [dependencies]
 lumbre-api.workspace = true
 lumbre-resources.workspace = true
-eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "wayland", "x11"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "wayland", "x11"] }
 # Nodalia Design Language: tokens and the egui style built from them.
-nodalia-theme = { git = "https://github.com/danielmigueltejedor/nodalia-design", rev = "55ef2eccee0ca0fda67bd1d31bfabb1a82ea098f", features = ["egui"] }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "f12b0c4e62f3be1374594b6a248363a4652ac58e", features = ["egui"] }
 
 [lints]
 workspace = true
