@@ -7,7 +7,7 @@ use std::fs;
 use std::io;
 use std::path::PathBuf;
 
-use jiff::Zoned;
+use jiff::ZonedDateTime;
 use lumbre_api::{Conversation, ConversationSummary, Role, StoredMessage};
 
 #[derive(Clone, Debug)]
@@ -16,7 +16,7 @@ pub struct History {
 }
 
 fn now() -> String {
-    Zoned::now().strftime("%Y-%m-%dT%H:%M:%S%:z").to_string()
+    ZonedDateTime::now().strftime("%Y-%m-%dT%H:%M:%S%:z").to_string()
 }
 
 fn valid_id(id: &str) -> bool {
@@ -90,7 +90,7 @@ impl History {
         let mut conversation = match id.filter(|id| *id != "new") {
             Some(id) => self.get(id)?,
             None => {
-                let stamp = Zoned::now().strftime("%Y%m%d-%H%M%S").to_string();
+                let stamp = ZonedDateTime::now().strftime("%Y%m%d-%H%M%S").to_string();
                 // Two conversations started in the same second get different ids.
                 let id = (0u32..)
                     .map(|n| if n == 0 { stamp.to_string() } else { format!("{stamp}-{n}") })
