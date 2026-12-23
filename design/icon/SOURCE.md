@@ -10,14 +10,6 @@
 | Licence | Public domain |
 | Retrieved | 2026-11-11, 1098×1537, 311 128 bytes, SHA-1 `cb9bb53d286b39eceaa39d0713a040f3f39f5234` (matches the value Commons reports) |
 
-`src.jpg` is that file, unmodified. `mask.png` is the subject mask produced from it by
-`mask.swift` (Apple Vision, macOS 14 or later) from the `nodalia-brand` repository — the same
-tool used for every Nodalia icon. `compose.py` builds the icons from the two.
-
-To regenerate everything in `assets/icons/`:
-
-```bash
-python3 design/icon/compose.py assets/icons     # needs Pillow
-```
-
-followed by the size exports (PNG sizes, `.ico`, and `.icns` with `iconutil` on macOS).
+`src.jpg` is that file, unmodified. `tools/app-icon` in
+[nodalia-design](https://github.com/getnodalia/nodalia-design) holds the drawing made after it and
+writes every file in `assets/icons/`.
