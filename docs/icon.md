@@ -8,7 +8,7 @@
 ## Concept
 
 Every Nodalia application is represented by a historical figure who stands for what the application
-does, drawn by Nodalia in four flat tones over something of their trade: Bernoulli and his
+does, drawn by Nodalia in flat colours over something of their trade: Bernoulli and his
 streamlines for Vortia, Eiffel and his lattice for Forja. Lumbre follows the family.
 
 **The sitter is Leonardo Torres Quevedo** (1852–1936), the Spanish engineer who built
@@ -54,8 +54,8 @@ look related in the interface even though the icons do not.
 | `design/icon/` | The source photograph and its licence |
 
 The drawing is vector. Its editable source is `tools/app-icon` in
-[nodalia-design](https://github.com/getnodalia/nodalia-design): the tone planes traced from the
-photograph, the palette, the glow and the Código mark. `apply.py lumbre` and `apply.py lumbre-code`
+[nodalia-design](https://github.com/getnodalia/nodalia-design): the pieces traced from the
+photograph, the palette, the flames and the Código mark. `apply.py lumbre` and `apply.py lumbre-code`
 there write every file above.
 
 Provenance and licence of the photograph: [`design/icon/SOURCE.md`](../design/icon/SOURCE.md).
