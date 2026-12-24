@@ -1,0 +1,85 @@
+available memory could not be read	käytettävissä olevaa muistia ei voitu lukea
+the system is short of memory	järjestelmässä on vähän muistia
+the system is critically short of memory	järjestelmässä on kriittisen vähän muistia
+a model was just unloaded because memory ran short	malli poistettiin juuri muistin loputtua
+running on battery	käytössä akku
+battery at {percent} %	akku {percent} %
+`{name}` is using {cores} cores	`{name}` käyttää {cores} ydintä
+your limit of {size}	rajasi {size}
+the system limit of {size} for this session	järjestelmän raja {size} tälle istunnolle
+saver mode	säästötila
+New conversation	Uusi keskustelu
+Search conversations	Hae keskusteluja
+No conversations yet.	Ei vielä keskusteluja.
+Nothing matches.	Ei osumia.
+Delete conversation	Poista keskustelu
+memory unknown	muisti tuntematon
+no model loaded	ei ladattua mallia
+memory pressure	muistipaine
+critical memory pressure	kriittinen muistipaine
+daemon {size}	daemon {size}
+Mode: {mode}	Tila: {mode}
+Automatic	Automaattinen
+Performance	Suorituskyky
+Saver	Säästö
+Memory available: {available} of {total}	Muistia käytettävissä: {available} / {total}
+Budget for a model: {size} ({verdict})	Malliin varattu budjetti: {size} ({verdict})
+run	suorita
+use a smaller model	käytä pienempää mallia
+wait	odota
+No limits apply.	Rajoituksia ei ole.
+Because: {reasons}	Syy: {reasons}
+Chat	Keskustelu
+Models	Mallit
+Privacy	Yksityisyys
+Not answered: nothing was loaded, to leave the computer to you.	Ei vastausta: mitään ei ladattu, jotta tietokone jää sinulle.
+Why: {reasons}.	Miksi: {reasons}.
+Try again in about {secs} s.	Yritä uudelleen noin {secs} s kuluttua.
+Not answered: no installed model fits right now.	Ei vastausta: yksikään asennettu malli ei mahdu juuri nyt.
+{detail} (budget {size}).	{detail} (budjetti {size}).
+Open Models	Avaa mallit
+Not answered: the inference backend is missing.	Ei vastausta: päättelymoottori puuttuu.
+Not answered: the request failed.	Ei vastausta: pyyntö epäonnistui.
+Model	Malli
+(no model installed; tools still answer)	(ei asennettua mallia; työkalut vastaavat silti)
+Ask something. Enter sends, Shift+Enter adds a line.	Kysy jotain. Enter lähettää, Vaihto+Enter lisää rivin.
+Stop	Pysäytä
+Send	Lähetä
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Kysy kellonaikaa, summaa tai tiedostoa, niin työkalu vastaa heti ilman mallia.
+Anything else is routed to the smallest installed model that can handle it.	Muu kysely ohjataan pienimpään asennettuun malliin, joka pystyy siihen.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametria · {publisher}
+model card	mallikortti
+{size} on disk	{size} levyllä
+≈ {size} in memory	≈ {size} muistissa
+Estimated from the file size and the configured context; not yet a measurement.	Arvio tiedostokoon ja asetetun kontekstin perusteella; ei vielä mittaus.
+does not fit right now	ei mahdu juuri nyt
+Dismiss	Hylkää
+Remove	Poista
+installed	asennettu
+Download	Lataa
+Downloads {size} from the address below and checks its SHA-256 before installing.	Lataa {size} alla olevasta osoitteesta ja tarkistaa SHA-256-tiivisteen ennen asennusta.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Malli saa juuri nyt käyttää enintään {budget} ({available} / {total} muistia vapaana).
+Limited because: {reasons}.	Rajoitettu, koska: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Ladattu: {model} {quant}, toimettomana {secs} s.
+Unload now	Vapauta nyt
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Avoimien painojen malleja. Mitään ei ladata ennen kuin painat Lataa; tiedostot tallentuvat Lumbren datakansioon.
+Where it runs	Missä se toimii
+On this computer. There is no account, no telemetry and no cloud service.	Tällä tietokoneella. Ei tiliä, ei telemetriaa eikä pilvipalvelua.
+Network	Verkko
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre yhdistää internetiin vain ladatakseen pyytämäsi mallin Lataa-painikkeessa näkyvästä osoitteesta.
+Local API	Paikallinen API
+Loopback only, protected by a token only your user can read: {path}	Vain loopback, suojattu tunnisteella, jonka vain käyttäjäsi voi lukea: {path}
+Conversations	Keskustelut
+Plain JSON files in {path}	Tavallisia JSON-tiedostoja kansiossa {path}
+Stored in {path}	Tallennettu kansioon {path}
+Files	Tiedostot
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Tiedostohaku lukee vain tiedostonimiä, ja vain kansioista, jotka on lueteltu kohdassa `search_roots` tiedostossa {path}. Oletuksena yhtään ei ole määritetty.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · käynnissä {secs} s
+The Lumbre daemon is not running	Lumbre-daemon ei ole käynnissä
+Start it	Käynnistä
+It uses a few megabytes while idle and loads a model only when a request needs one.	Se käyttää muutamia megatavuja lepotilassa ja lataa mallin vain kun pyyntö sitä tarvitsee.
+routing	reititys
+loading {model}	ladataan {model}
+stopped	pysäytetty
+smaller tier	pienempi taso

@@ -1,0 +1,85 @@
+available memory could not be read	空きメモリを読み取れませんでした
+the system is short of memory	システムのメモリが不足しています
+the system is critically short of memory	システムのメモリが非常に不足しています
+a model was just unloaded because memory ran short	メモリ不足のため、モデルが今しがたアンロードされました
+running on battery	バッテリーで動作中
+battery at {percent} %	バッテリー残量 {percent} %
+`{name}` is using {cores} cores	`{name}` が {cores} コアを使用中
+your limit of {size}	上限 {size}
+the system limit of {size} for this session	このセッションのシステム上限 {size}
+saver mode	省電力モード
+New conversation	新しい会話
+Search conversations	会話を検索
+No conversations yet.	会話はまだありません。
+Nothing matches.	一致するものがありません。
+Delete conversation	会話を削除
+memory unknown	メモリ不明
+no model loaded	モデルが読み込まれていません
+memory pressure	メモリ逼迫
+critical memory pressure	メモリ深刻な逼迫
+daemon {size}	デーモン {size}
+Mode: {mode}	モード: {mode}
+Automatic	自動
+Performance	パフォーマンス
+Saver	省電力
+Memory available: {available} of {total}	利用可能なメモリ: {available} / {total}
+Budget for a model: {size} ({verdict})	モデルの予算: {size} ({verdict})
+run	実行可能
+use a smaller model	より小さいモデルを使う
+wait	待機
+No limits apply.	制限はありません。
+Because: {reasons}	理由: {reasons}
+Chat	チャット
+Models	モデル
+Privacy	プライバシー
+Not answered: nothing was loaded, to leave the computer to you.	応答しません: 何も読み込まず、コンピューターをお客様の手元に残しました。
+Why: {reasons}.	理由: {reasons}。
+Try again in about {secs} s.	約 {secs} 秒後にもう一度お試しください。
+Not answered: no installed model fits right now.	応答しません: 今は、インストール済みのどのモデルも収まりません。
+{detail} (budget {size}).	{detail}(予算 {size})。
+Open Models	モデルを開く
+Not answered: the inference backend is missing.	応答しません: 推論バックエンドがありません。
+Not answered: the request failed.	応答しません: リクエストが失敗しました。
+Model	モデル
+(no model installed; tools still answer)	(モデルが未インストールです。ツールは引き続き応答します)
+Ask something. Enter sends, Shift+Enter adds a line.	質問を入力してください。Enter で送信、Shift+Enter で改行します。
+Stop	停止
+Send	送信
+Ask for the time, a sum or a file and a tool answers at once, with no model.	時刻、計算、ファイルを尋ねると、モデルなしで即座にツールが答えます。
+Anything else is routed to the smallest installed model that can handle it.	それ以外は、対応できる最小のインストール済みモデルに振り分けられます。
+{tier} · {parameters} parameters · {publisher}	{tier} · パラメーター {parameters} · {publisher}
+model card	モデルカード
+{size} on disk	ディスク上 {size}
+≈ {size} in memory	≈ メモリ上 {size}
+Estimated from the file size and the configured context; not yet a measurement.	ファイルサイズと設定されたコンテキストからの推定値で、まだ実測値ではありません。
+does not fit right now	今は収まりません
+Dismiss	閉じる
+Remove	削除
+installed	インストール済み
+Download	ダウンロード
+Downloads {size} from the address below and checks its SHA-256 before installing.	下のアドレスから {size} をダウンロードし、インストール前に SHA-256 を検証します。
+Right now a model may use up to {budget} ({available} of {total} memory available).	現在、モデルは最大 {budget} を使用できます(利用可能なメモリ {available} / {total})。
+Limited because: {reasons}.	制限の理由: {reasons}。
+Loaded: {model} {quant} — idle {secs} s.	読み込み済み: {model} {quant} — {secs} 秒間アイドル。
+Unload now	今すぐアンロード
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	オープンウェイトのモデルです。ダウンロードを押すまで何もダウンロードされません。ファイルは Lumbre のデータフォルダーに保存されます。
+Where it runs	実行場所
+On this computer. There is no account, no telemetry and no cloud service.	このコンピューター上で動作します。アカウント、テレメトリー、クラウドサービスはありません。
+Network	ネットワーク
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre がインターネットに接続するのは、お客様が指定したモデルをダウンロードするときだけで、接続先はダウンロードボタンに表示されます。
+Local API	ローカル API
+Loopback only, protected by a token only your user can read: {path}	ループバックのみで、ユーザーだけが読めるトークンで保護されます: {path}
+Conversations	会話
+Plain JSON files in {path}	{path} に保存されるプレーンな JSON ファイル
+Stored in {path}	保存先: {path}
+Files	ファイル
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	ファイル検索はファイル名のみを読み、{path} 内の `search_roots` に列挙されたフォルダーのみを対象にします。既定では何も設定されていません。
+Daemon	デーモン
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · 稼働 {secs} 秒
+The Lumbre daemon is not running	Lumbre デーモンは実行されていません
+Start it	開始
+It uses a few megabytes while idle and loads a model only when a request needs one.	待機中は数メガバイトしか使わず、リクエストが必要とするときだけモデルを読み込みます。
+routing	ルーティング
+loading {model}	{model} を読み込み中
+stopped	停止
+smaller tier	より小さい階層

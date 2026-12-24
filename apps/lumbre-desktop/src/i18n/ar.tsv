@@ -1,0 +1,85 @@
+available memory could not be read	تعذّرت قراءة الذاكرة المتاحة
+the system is short of memory	الذاكرة في النظام شبه ممتلئة
+the system is critically short of memory	الذاكرة في النظام ممتلئة بشكل حرج
+a model was just unloaded because memory ran short	أُلغي تحميل نموذج للتو لأن الذاكرة نفدت
+running on battery	يعمل على البطارية
+battery at {percent} %	البطارية عند {percent} %
+`{name}` is using {cores} cores	`{name}` يستخدم {cores} أنوية
+your limit of {size}	حدّك هو {size}
+the system limit of {size} for this session	حد النظام {size} لهذه الجلسة
+saver mode	وضع التوفير
+New conversation	محادثة جديدة
+Search conversations	البحث في المحادثات
+No conversations yet.	لا توجد محادثات بعد.
+Nothing matches.	لا توجد نتائج مطابقة.
+Delete conversation	حذف المحادثة
+memory unknown	الذاكرة غير معروفة
+no model loaded	لا يوجد نموذج محمّل
+memory pressure	ضغط على الذاكرة
+critical memory pressure	ضغط حرج على الذاكرة
+daemon {size}	الخدمة الخلفية {size}
+Mode: {mode}	الوضع: {mode}
+Automatic	تلقائي
+Performance	الأداء
+Saver	التوفير
+Memory available: {available} of {total}	الذاكرة المتاحة: {available} من {total}
+Budget for a model: {size} ({verdict})	ميزانية النموذج: {size} ({verdict})
+run	تشغيل
+use a smaller model	استخدم نموذجاً أصغر
+wait	انتظر
+No limits apply.	لا تُطبَّق أي حدود.
+Because: {reasons}	بسبب: {reasons}
+Chat	الدردشة
+Models	النماذج
+Privacy	الخصوصية
+Not answered: nothing was loaded, to leave the computer to you.	لم تتم الإجابة: لم يُحمَّل أي نموذج، ليبقى الحاسوب تحت تصرفك.
+Why: {reasons}.	السبب: {reasons}.
+Try again in about {secs} s.	أعد المحاولة بعد نحو {secs} ثانية.
+Not answered: no installed model fits right now.	لم تتم الإجابة: لا يناسب أي نموذج مثبّت الآن.
+{detail} (budget {size}).	{detail} (الميزانية {size}).
+Open Models	فتح النماذج
+Not answered: the inference backend is missing.	لم تتم الإجابة: محرك الاستدلال غير متوفر.
+Not answered: the request failed.	لم تتم الإجابة: فشل الطلب.
+Model	النموذج
+(no model installed; tools still answer)	(لا يوجد نموذج مثبّت؛ الأدوات ما زالت تجيب)
+Ask something. Enter sends, Shift+Enter adds a line.	اطرح سؤالاً. Enter للإرسال، وShift+Enter لسطر جديد.
+Stop	إيقاف
+Send	إرسال
+Ask for the time, a sum or a file and a tool answers at once, with no model.	اسأل عن الوقت أو عن حاصل جمع أو عن ملف، وستجيب الأداة فوراً دون نموذج.
+Anything else is routed to the smallest installed model that can handle it.	يُوجَّه أي طلب آخر إلى أصغر نموذج مثبّت قادر على معالجته.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} معلمة · {publisher}
+model card	بطاقة النموذج
+{size} on disk	{size} على القرص
+≈ {size} in memory	≈ {size} في الذاكرة
+Estimated from the file size and the configured context; not yet a measurement.	تقدير مبني على حجم الملف والسياق المضبوط، وليس قياساً فعلياً بعد.
+does not fit right now	لا يناسب الآن
+Dismiss	إغلاق
+Remove	إزالة
+installed	مثبّت
+Download	تنزيل
+Downloads {size} from the address below and checks its SHA-256 before installing.	يُنزَّل {size} من العنوان أدناه، ويُتحقَّق من SHA-256 قبل التثبيت.
+Right now a model may use up to {budget} ({available} of {total} memory available).	يمكن للنموذج الآن أن يستخدم حتى {budget} (الذاكرة المتاحة {available} من {total}).
+Limited because: {reasons}.	مقيّد بسبب: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	محمّل: {model} {quant} — خامل منذ {secs} ثانية.
+Unload now	إلغاء التحميل الآن
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	نماذج ذات أوزان مفتوحة. لا يُنزَّل شيء حتى تضغط تنزيل؛ وتُحفظ الملفات في مجلد بيانات Lumbre.
+Where it runs	مكان التشغيل
+On this computer. There is no account, no telemetry and no cloud service.	على هذا الحاسوب. لا حساب، ولا قياس عن بُعد، ولا خدمة سحابية.
+Network	الشبكة
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	لا يتصل Lumbre بالإنترنت إلا لتنزيل النموذج الذي طلبته، من العنوان المعروض على زر التنزيل.
+Local API	واجهة API المحلية
+Loopback only, protected by a token only your user can read: {path}	للعنوان المحلي فقط، ومحمية برمز لا يقرؤه إلا مستخدمك: {path}
+Conversations	المحادثات
+Plain JSON files in {path}	ملفات JSON عادية في {path}
+Stored in {path}	محفوظة في {path}
+Files	الملفات
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	يقرأ البحث في الملفات أسماءها فقط، ولا يبحث إلا في المجلدات المدرجة تحت `search_roots` في {path}. لا يُضبط أي مجلد افتراضياً.
+Daemon	الخدمة الخلفية
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · عاملة منذ {secs} ثانية
+The Lumbre daemon is not running	خدمة Lumbre الخلفية غير قيد التشغيل
+Start it	بدء
+It uses a few megabytes while idle and loads a model only when a request needs one.	تستهلك بضعة ميغابايتات وهي خاملة، ولا تُحمّل نموذجاً إلا عندما يحتاجه طلب.
+routing	التوجيه
+loading {model}	جارٍ تحميل {model}
+stopped	متوقف
+smaller tier	مستوى أصغر

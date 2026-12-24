@@ -1,0 +1,85 @@
+available memory could not be read	Доступный объём памяти не удалось определить
+the system is short of memory	В системе не хватает памяти
+the system is critically short of memory	В системе критически не хватает памяти
+a model was just unloaded because memory ran short	Модель только что выгружена, потому что памяти стало мало
+running on battery	Работа от батареи
+battery at {percent} %	Заряд батареи {percent} %
+`{name}` is using {cores} cores	`{name}` использует ядер: {cores}
+your limit of {size}	Ваш лимит: {size}
+the system limit of {size} for this session	Системный лимит для этого сеанса: {size}
+saver mode	режим экономии
+New conversation	Новый разговор
+Search conversations	Поиск по разговорам
+No conversations yet.	Разговоров пока нет.
+Nothing matches.	Ничего не найдено.
+Delete conversation	Удалить разговор
+memory unknown	объём памяти неизвестен
+no model loaded	модель не загружена
+memory pressure	нехватка памяти
+critical memory pressure	критическая нехватка памяти
+daemon {size}	демон {size}
+Mode: {mode}	Режим: {mode}
+Automatic	Автоматический
+Performance	Производительность
+Saver	Экономия
+Memory available: {available} of {total}	Доступно памяти: {available} из {total}
+Budget for a model: {size} ({verdict})	Бюджет для модели: {size} ({verdict})
+run	запускать
+use a smaller model	использовать модель меньше
+wait	ждать
+No limits apply.	Ограничений нет.
+Because: {reasons}	Причины: {reasons}
+Chat	Чат
+Models	Модели
+Privacy	Конфиденциальность
+Not answered: nothing was loaded, to leave the computer to you.	Не отвечено: ничего не загружено, чтобы компьютер оставался в вашем распоряжении.
+Why: {reasons}.	Почему: {reasons}.
+Try again in about {secs} s.	Повторите примерно через {secs} с.
+Not answered: no installed model fits right now.	Не отвечено: сейчас ни одна установленная модель не помещается.
+{detail} (budget {size}).	{detail} (бюджет {size}).
+Open Models	Открыть модели
+Not answered: the inference backend is missing.	Не отвечено: отсутствует движок вывода.
+Not answered: the request failed.	Не отвечено: запрос не выполнен.
+Model	Модель
+(no model installed; tools still answer)	(модель не установлена; инструменты всё равно отвечают)
+Ask something. Enter sends, Shift+Enter adds a line.	Задайте вопрос. Enter отправляет, Shift+Enter добавляет строку.
+Stop	Стоп
+Send	Отправить
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Спросите время, сумму или файл, и инструмент ответит сразу, без модели.
+Anything else is routed to the smallest installed model that can handle it.	Всё остальное направляется в самую маленькую установленную модель, которая с этим справится.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} параметров · {publisher}
+model card	карточка модели
+{size} on disk	{size} на диске
+≈ {size} in memory	≈ {size} в памяти
+Estimated from the file size and the configured context; not yet a measurement.	Оценка по размеру файла и заданному контексту; пока не измерение.
+does not fit right now	сейчас не помещается
+Dismiss	Закрыть
+Remove	Удалить
+installed	установлена
+Download	Скачать
+Downloads {size} from the address below and checks its SHA-256 before installing.	Скачивается {size} по адресу ниже, перед установкой проверяется SHA-256.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Сейчас модель может использовать до {budget} (доступно памяти: {available} из {total}).
+Limited because: {reasons}.	Ограничено: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Загружена: {model} {quant} — простой {secs} с.
+Unload now	Выгрузить сейчас
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Модели с открытыми весами. Ничего не скачивается, пока вы не нажмёте «Скачать»; файлы сохраняются в папку данных Lumbre.
+Where it runs	Где работает
+On this computer. There is no account, no telemetry and no cloud service.	На этом компьютере. Нет учётной записи, телеметрии и облачного сервиса.
+Network	Сеть
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre подключается к интернету только для скачивания выбранной вами модели, по адресу, указанному на кнопке «Скачать».
+Local API	Локальный API
+Loopback only, protected by a token only your user can read: {path}	Только локальная петля, защищено токеном, который может прочитать только ваш пользователь: {path}
+Conversations	Разговоры
+Plain JSON files in {path}	Обычные файлы JSON в {path}
+Stored in {path}	Хранятся в {path}
+Files	Файлы
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Поиск файлов читает только имена и только в папках из списка `search_roots` в {path}. По умолчанию ни одна не настроена.
+Daemon	Демон
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · работает {secs} с
+The Lumbre daemon is not running	Демон Lumbre не запущен
+Start it	Запустить
+It uses a few megabytes while idle and loads a model only when a request needs one.	В простое он занимает несколько мегабайт и загружает модель, только когда её требует запрос.
+routing	маршрутизация
+loading {model}	загрузка {model}
+stopped	остановлен
+smaller tier	меньший уровень

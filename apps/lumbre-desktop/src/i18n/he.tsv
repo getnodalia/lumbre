@@ -1,0 +1,85 @@
+available memory could not be read	לא ניתן לקרוא את הזיכרון הזמין
+the system is short of memory	בזיכרון של המערכת חסר מקום
+the system is critically short of memory	הזיכרון של המערכת חסר מאוד
+a model was just unloaded because memory ran short	מודל נפרק זה עתה כי הזיכרון אזל
+running on battery	פועל על סוללה
+battery at {percent} %	סוללה ב-{percent} %
+`{name}` is using {cores} cores	`{name}` משתמש ב-{cores} ליבות
+your limit of {size}	המגבלה שלך: {size}
+the system limit of {size} for this session	מגבלת המערכת של {size} לסשן הזה
+saver mode	מצב חיסכון
+New conversation	שיחה חדשה
+Search conversations	חיפוש שיחות
+No conversations yet.	אין עדיין שיחות.
+Nothing matches.	שום דבר לא תואם.
+Delete conversation	מחיקת שיחה
+memory unknown	זיכרון לא ידוע
+no model loaded	לא נטען מודל
+memory pressure	לחץ על הזיכרון
+critical memory pressure	לחץ קריטי על הזיכרון
+daemon {size}	דימון {size}
+Mode: {mode}	מצב: {mode}
+Automatic	אוטומטי
+Performance	ביצועים
+Saver	חיסכון
+Memory available: {available} of {total}	זיכרון זמין: {available} מתוך {total}
+Budget for a model: {size} ({verdict})	תקציב למודל: {size} ({verdict})
+run	הרץ
+use a smaller model	השתמש במודל קטן יותר
+wait	המתן
+No limits apply.	אין מגבלות שחלות.
+Because: {reasons}	בגלל: {reasons}
+Chat	צ'אט
+Models	מודלים
+Privacy	פרטיות
+Not answered: nothing was loaded, to leave the computer to you.	לא נענה: שום מודל לא נטען, כדי שהמחשב יישאר בידיך.
+Why: {reasons}.	למה: {reasons}.
+Try again in about {secs} s.	נסה שוב בעוד כ-{secs} שניות.
+Not answered: no installed model fits right now.	לא נענה: אף מודל מותקן לא נכנס כרגע.
+{detail} (budget {size}).	{detail} (תקציב {size}).
+Open Models	פתח מודלים
+Not answered: the inference backend is missing.	לא נענה: מנוע ההסקה חסר.
+Not answered: the request failed.	לא נענה: הבקשה נכשלה.
+Model	מודל
+(no model installed; tools still answer)	(לא מותקן מודל; הכלים עדיין עונים)
+Ask something. Enter sends, Shift+Enter adds a line.	שאל משהו. Enter שולח, Shift+Enter מוסיף שורה.
+Stop	עצור
+Send	שלח
+Ask for the time, a sum or a file and a tool answers at once, with no model.	שאל על השעה, על חישוב או על קובץ, והכלי יענה מיד, בלי מודל.
+Anything else is routed to the smallest installed model that can handle it.	כל דבר אחר מנותב למודל המותקן הקטן ביותר שיכול לטפל בו.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} פרמטרים · {publisher}
+model card	כרטיס מודל
+{size} on disk	{size} בדיסק
+≈ {size} in memory	≈ {size} בזיכרון
+Estimated from the file size and the configured context; not yet a measurement.	מוערך לפי גודל הקובץ וההקשר שהוגדר; עדיין לא מדידה.
+does not fit right now	לא נכנס כרגע
+Dismiss	סגור
+Remove	הסר
+installed	מותקן
+Download	הורד
+Downloads {size} from the address below and checks its SHA-256 before installing.	מורד {size} מהכתובת שלמטה, ונבדק SHA-256 לפני ההתקנה.
+Right now a model may use up to {budget} ({available} of {total} memory available).	כרגע מודל רשאי להשתמש עד {budget} (זיכרון זמין {available} מתוך {total}).
+Limited because: {reasons}.	מוגבל בגלל: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	נטען: {model} {quant} — במנוחה {secs} שניות.
+Unload now	פרוק עכשיו
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	מודלים עם משקולות פתוחות. שום דבר לא יורד עד שתלחץ על הורד; הקבצים נשמרים בתיקיית הנתונים של Lumbre.
+Where it runs	איפה זה רץ
+On this computer. There is no account, no telemetry and no cloud service.	על המחשב הזה. אין חשבון, אין טלמטריה ואין שירות ענן.
+Network	רשת
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre מתחבר לאינטרנט רק כדי להוריד מודל שביקשת, מהכתובת שמוצגת על כפתור הורד.
+Local API	API מקומי
+Loopback only, protected by a token only your user can read: {path}	רק loopback, מוגן באסימון שרק המשתמש שלך יכול לקרוא: {path}
+Conversations	שיחות
+Plain JSON files in {path}	קבצי JSON רגילים ב-{path}
+Stored in {path}	נשמר ב-{path}
+Files	קבצים
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	חיפוש קבצים קורא שמות קבצים בלבד, ורק בתיקיות שמפורטות תחת `search_roots` ב-{path}. לא מוגדרת תיקייה כברירת מחדל.
+Daemon	דימון
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · פעיל {secs} שניות
+The Lumbre daemon is not running	דימון Lumbre לא פועל
+Start it	התחל
+It uses a few megabytes while idle and loads a model only when a request needs one.	במצב המתנה הוא משתמש בכמה מגה-בייט בלבד, וטוען מודל רק כשבקשה צריכה אותו.
+routing	ניתוב
+loading {model}	טוען {model}
+stopped	נעצר
+smaller tier	דרגה קטנה יותר

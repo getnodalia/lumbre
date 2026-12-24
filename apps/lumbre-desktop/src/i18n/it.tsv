@@ -1,0 +1,85 @@
+available memory could not be read	impossibile leggere la memoria disponibile
+the system is short of memory	la memoria di sistema sta per esaurirsi
+the system is critically short of memory	la memoria di sistema è quasi esaurita
+a model was just unloaded because memory ran short	un modello è stato scaricato perché la memoria stava per finire
+running on battery	in esecuzione a batteria
+battery at {percent} %	batteria al {percent} %
+`{name}` is using {cores} cores	`{name}` usa {cores} core
+your limit of {size}	il tuo limite di {size}
+the system limit of {size} for this session	il limite di sistema di {size} per questa sessione
+saver mode	modalità risparmio
+New conversation	Nuova conversazione
+Search conversations	Cerca conversazioni
+No conversations yet.	Nessuna conversazione.
+Nothing matches.	Nessun risultato.
+Delete conversation	Elimina conversazione
+memory unknown	memoria sconosciuta
+no model loaded	nessun modello caricato
+memory pressure	pressione della memoria
+critical memory pressure	pressione critica della memoria
+daemon {size}	servizio {size}
+Mode: {mode}	Modalità: {mode}
+Automatic	Automatica
+Performance	Prestazioni
+Saver	Risparmio
+Memory available: {available} of {total}	Memoria disponibile: {available} di {total}
+Budget for a model: {size} ({verdict})	Budget per un modello: {size} ({verdict})
+run	esegui
+use a smaller model	usa un modello più piccolo
+wait	attendi
+No limits apply.	Nessun limite applicato.
+Because: {reasons}	Perché: {reasons}
+Chat	Chat
+Models	Modelli
+Privacy	Privacy
+Not answered: nothing was loaded, to leave the computer to you.	Non risposto: non è stato caricato nulla, per lasciare il computer libero.
+Why: {reasons}.	Motivo: {reasons}.
+Try again in about {secs} s.	Riprova tra circa {secs} s.
+Not answered: no installed model fits right now.	Non risposto: nessun modello installato entra in memoria al momento.
+{detail} (budget {size}).	{detail} (budget {size}).
+Open Models	Apri modelli
+Not answered: the inference backend is missing.	Non risposto: manca il motore di inferenza.
+Not answered: the request failed.	Non risposto: la richiesta non è riuscita.
+Model	Modello
+(no model installed; tools still answer)	(nessun modello installato; gli strumenti rispondono comunque)
+Ask something. Enter sends, Shift+Enter adds a line.	Scrivi qualcosa. Invio invia, Maiusc+Invio aggiunge una riga.
+Stop	Interrompi
+Send	Invia
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Chiedi l'ora, una somma o un file: uno strumento risponde subito, senza modello.
+Anything else is routed to the smallest installed model that can handle it.	Tutto il resto viene instradato al modello installato più piccolo in grado di gestirlo.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametri · {publisher}
+model card	scheda del modello
+{size} on disk	{size} su disco
+≈ {size} in memory	≈ {size} in memoria
+Estimated from the file size and the configured context; not yet a measurement.	Stimato dalla dimensione del file e dal contesto configurato; non ancora una misura.
+does not fit right now	non entra al momento
+Dismiss	Ignora
+Remove	Rimuovi
+installed	installato
+Download	Scarica
+Downloads {size} from the address below and checks its SHA-256 before installing.	Scarica {size} dall'indirizzo qui sotto e verifica il SHA-256 prima dell'installazione.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Al momento un modello può usare fino a {budget} ({available} di {total} di memoria disponibile).
+Limited because: {reasons}.	Limitato perché: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Caricato: {model} {quant}, inattivo da {secs} s.
+Unload now	Rilascia ora
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modelli a pesi aperti. Non si scarica nulla finché non premi Scarica; i file vanno nella cartella dei dati di Lumbre.
+Where it runs	Dove viene eseguito
+On this computer. There is no account, no telemetry and no cloud service.	Su questo computer. Nessun account, nessuna telemetria e nessun servizio cloud.
+Network	Rete
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre si connette a internet solo per scaricare un modello richiesto, dall'indirizzo mostrato sul pulsante Scarica.
+Local API	API locale
+Loopback only, protected by a token only your user can read: {path}	Solo loopback, protetta da un token che solo il tuo utente può leggere: {path}
+Conversations	Conversazioni
+Plain JSON files in {path}	File JSON semplici in {path}
+Stored in {path}	Salvate in {path}
+Files	File
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	La ricerca di file legge solo i nomi, e solo nelle cartelle elencate in `search_roots` in {path}. Per impostazione predefinita non ne è configurata nessuna.
+Daemon	Servizio
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · attivo da {secs} s
+The Lumbre daemon is not running	Il servizio Lumbre non è in esecuzione
+Start it	Avvia
+It uses a few megabytes while idle and loads a model only when a request needs one.	Usa pochi megabyte da fermo e carica un modello solo quando una richiesta ne ha bisogno.
+routing	instradamento
+loading {model}	caricamento di {model}
+stopped	fermato
+smaller tier	livello più piccolo

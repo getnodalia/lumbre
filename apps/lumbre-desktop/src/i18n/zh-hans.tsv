@@ -1,0 +1,85 @@
+available memory could not be read	无法读取可用内存
+the system is short of memory	系统内存不足
+the system is critically short of memory	系统内存严重不足
+a model was just unloaded because memory ran short	因内存不足，刚刚卸载了一个模型
+running on battery	正在使用电池供电
+battery at {percent} %	电量 {percent} %
+`{name}` is using {cores} cores	`{name}` 正在使用 {cores} 个核心
+your limit of {size}	你的上限为 {size}
+the system limit of {size} for this session	本次会话的系统上限为 {size}
+saver mode	节能模式
+New conversation	新建对话
+Search conversations	搜索对话
+No conversations yet.	还没有对话。
+Nothing matches.	没有匹配项。
+Delete conversation	删除对话
+memory unknown	内存未知
+no model loaded	未加载模型
+memory pressure	内存压力
+critical memory pressure	内存严重压力
+daemon {size}	守护进程 {size}
+Mode: {mode}	模式：{mode}
+Automatic	自动
+Performance	性能
+Saver	节能
+Memory available: {available} of {total}	可用内存：{available} / {total}
+Budget for a model: {size} ({verdict})	模型预算：{size}（{verdict}）
+run	可运行
+use a smaller model	使用更小的模型
+wait	等待
+No limits apply.	没有任何限制。
+Because: {reasons}	原因：{reasons}
+Chat	聊天
+Models	模型
+Privacy	隐私
+Not answered: nothing was loaded, to leave the computer to you.	未作答：没有加载任何模型，让电脑保持空闲，交还给你。
+Why: {reasons}.	原因：{reasons}。
+Try again in about {secs} s.	约 {secs} 秒后重试。
+Not answered: no installed model fits right now.	未作答：目前没有已安装的模型能容纳。
+{detail} (budget {size}).	{detail}（预算 {size}）。
+Open Models	打开模型
+Not answered: the inference backend is missing.	未作答：缺少推理后端。
+Not answered: the request failed.	未作答：请求失败。
+Model	模型
+(no model installed; tools still answer)	（未安装模型；工具仍可作答）
+Ask something. Enter sends, Shift+Enter adds a line.	请输入问题。按 Enter 发送，Shift+Enter 换行。
+Stop	停止
+Send	发送
+Ask for the time, a sum or a file and a tool answers at once, with no model.	询问时间、求和或文件，工具会立即作答，无需模型。
+Anything else is routed to the smallest installed model that can handle it.	其他请求会交给能够处理它的最小已安装模型。
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} 参数 · {publisher}
+model card	模型卡片
+{size} on disk	磁盘占用 {size}
+≈ {size} in memory	≈ 内存占用 {size}
+Estimated from the file size and the configured context; not yet a measurement.	根据文件大小和所配置的上下文估算，尚非实测值。
+does not fit right now	目前放不下
+Dismiss	关闭
+Remove	移除
+installed	已安装
+Download	下载
+Downloads {size} from the address below and checks its SHA-256 before installing.	将从下方地址下载 {size}，安装前会校验 SHA-256。
+Right now a model may use up to {budget} ({available} of {total} memory available).	当前模型最多可使用 {budget}（可用内存 {available} / {total}）。
+Limited because: {reasons}.	受限原因：{reasons}。
+Loaded: {model} {quant} — idle {secs} s.	已加载：{model} {quant} — 空闲 {secs} 秒。
+Unload now	立即卸载
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	开放权重模型。在你点击“下载”之前不会下载任何内容；文件保存到 Lumbre 数据文件夹。
+Where it runs	运行位置
+On this computer. There is no account, no telemetry and no cloud service.	在本机运行。没有账户、没有遥测，也没有云服务。
+Network	网络
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre 仅在下载你所选模型时连接互联网，地址显示在“下载”按钮上。
+Local API	本地 API
+Loopback only, protected by a token only your user can read: {path}	仅限回环地址，由只有你的用户账户可读取的令牌保护：{path}
+Conversations	对话
+Plain JSON files in {path}	{path} 中的普通 JSON 文件
+Stored in {path}	保存在 {path}
+Files	文件
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	文件搜索只读取文件名，且仅限 {path} 中 `search_roots` 所列的文件夹。默认未配置任何文件夹。
+Daemon	守护进程
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · 已运行 {secs} 秒
+The Lumbre daemon is not running	Lumbre 守护进程未运行
+Start it	启动
+It uses a few megabytes while idle and loads a model only when a request needs one.	空闲时仅占用几 MB，只有请求需要时才加载模型。
+routing	路由
+loading {model}	正在加载 {model}
+stopped	已停止
+smaller tier	更小的档位

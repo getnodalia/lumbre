@@ -1,0 +1,85 @@
+available memory could not be read	a rendelkezésre álló memória nem olvasható
+the system is short of memory	kevés a memória a rendszerben
+the system is critically short of memory	kritikusan kevés a memória a rendszerben
+a model was just unloaded because memory ran short	egy modellt most lecsatoltak, mert elfogyott a memória
+running on battery	akkumulátorról működik
+battery at {percent} %	akkumulátor: {percent} %
+`{name}` is using {cores} cores	`{name}` {cores} magot használ
+your limit of {size}	az Ön {size} korlátja
+the system limit of {size} for this session	a rendszer {size} korlátja ehhez a munkamenethez
+saver mode	takarékos mód
+New conversation	Új beszélgetés
+Search conversations	Beszélgetések keresése
+No conversations yet.	Még nincs beszélgetés.
+Nothing matches.	Nincs találat.
+Delete conversation	Beszélgetés törlése
+memory unknown	ismeretlen memória
+no model loaded	nincs betöltött modell
+memory pressure	memórianyomás
+critical memory pressure	kritikus memórianyomás
+daemon {size}	démon: {size}
+Mode: {mode}	Mód: {mode}
+Automatic	Automatikus
+Performance	Teljesítmény
+Saver	Takarékos
+Memory available: {available} of {total}	Elérhető memória: {available} / {total}
+Budget for a model: {size} ({verdict})	Keret egy modellhez: {size} ({verdict})
+run	futtatható
+use a smaller model	kisebb modell használata
+wait	várni kell
+No limits apply.	Nincs érvényes korlát.
+Because: {reasons}	Mert: {reasons}
+Chat	Csevegés
+Models	Modellek
+Privacy	Adatvédelem
+Not answered: nothing was loaded, to leave the computer to you.	Nem válaszolt: semmi nem töltődött be, hogy a számítógép szabad maradjon.
+Why: {reasons}.	Ok: {reasons}.
+Try again in about {secs} s.	Próbálja újra körülbelül {secs} mp múlva.
+Not answered: no installed model fits right now.	Nem válaszolt: jelenleg egyetlen telepített modell sem fér bele.
+{detail} (budget {size}).	{detail} (keret: {size}).
+Open Models	Modellek megnyitása
+Not answered: the inference backend is missing.	Nem válaszolt: hiányzik a következtetőmotor.
+Not answered: the request failed.	Nem válaszolt: a kérés sikertelen volt.
+Model	Modell
+(no model installed; tools still answer)	(nincs telepített modell; az eszközök továbbra is válaszolnak)
+Ask something. Enter sends, Shift+Enter adds a line.	Kérdezzen bármit. Az Enter elküld, a Shift+Enter új sort ad.
+Stop	Leállítás
+Send	Küldés
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Kérdezzen időt, összeget vagy fájlt: egy eszköz azonnal válaszol, modell nélkül.
+Anything else is routed to the smallest installed model that can handle it.	Minden más a legkisebb telepített modellhez kerül, amely képes kezelni.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} paraméter · {publisher}
+model card	modellkártya
+{size} on disk	{size} lemezterület
+≈ {size} in memory	≈ {size} memória
+Estimated from the file size and the configured context; not yet a measurement.	A fájlméret és a beállított kontextus alapján becsült érték; még nem mérés.
+does not fit right now	jelenleg nem fér bele
+Dismiss	Bezárás
+Remove	Eltávolítás
+installed	telepítve
+Download	Letöltés
+Downloads {size} from the address below and checks its SHA-256 before installing.	A lenti címről tölti le ({size}), és a telepítés előtt ellenőrzi a SHA-256 értékét.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Egy modell most legfeljebb {budget} memóriát használhat ({available} / {total} memória szabad).
+Limited because: {reasons}.	Korlátozva, mert: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Betöltve: {model} {quant} — {secs} mp óta tétlen.
+Unload now	Lecsatolás most
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Nyílt súlyú modellek. Semmi nem töltődik le, amíg meg nem nyomja a Letöltés gombot; a fájlok a Lumbre adatmappájába kerülnek.
+Where it runs	Hol fut
+On this computer. There is no account, no telemetry and no cloud service.	Ezen a számítógépen. Nincs fiók, nincs telemetria és nincs felhőszolgáltatás.
+Network	Hálózat
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	A Lumbre csak az Ön által kért modell letöltéséhez csatlakozik az internetre, a Letöltés gombon látható címről.
+Local API	Helyi API
+Loopback only, protected by a token only your user can read: {path}	Csak loopback, egy olyan tokennel védve, amelyet csak a felhasználója olvashat: {path}
+Conversations	Beszélgetések
+Plain JSON files in {path}	Egyszerű JSON-fájlok itt: {path}
+Stored in {path}	Mentve ide: {path}
+Files	Fájlok
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	A fájlkeresés csak fájlneveket olvas, és csak a {path} fájlban a `search_roots` alatt felsorolt mappákban. Alapértelmezés szerint egy sincs beállítva.
+Daemon	Démon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · fut {secs} mp óta
+The Lumbre daemon is not running	A Lumbre démon nem fut
+Start it	Indítás
+It uses a few megabytes while idle and loads a model only when a request needs one.	Tétlenül néhány megabájtot használ, és csak akkor tölt be modellt, ha egy kérés igényli.
+routing	útválasztás
+loading {model}	{model} betöltése
+stopped	leállítva
+smaller tier	kisebb szint

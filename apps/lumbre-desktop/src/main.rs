@@ -6,6 +6,7 @@
 
 mod app;
 mod capture;
+mod i18n;
 mod worker;
 
 use nodalia_theme::for_egui::{apply_system, Appearance};

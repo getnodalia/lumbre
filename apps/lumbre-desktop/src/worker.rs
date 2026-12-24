@@ -3,6 +3,7 @@
 //! The interface reads [`State`]; background threads fill it in and ask for a repaint. Nothing in
 //! `State` is made up locally: each field is the daemon's last answer, or the error it gave.
 
+use crate::i18n::{tr, trf};
 use std::collections::BTreeMap;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex, MutexGuard};
@@ -232,7 +233,7 @@ impl Worker {
         self.update(|state| {
             state.bubbles.push(Bubble::User(text.clone()));
             state.streaming = Some(String::new());
-            state.phase = Some("routing".into());
+            state.phase = Some(tr("routing").into());
         });
         std::thread::spawn(move || {
             let request = ChatRequest {
@@ -250,7 +251,7 @@ impl Worker {
                             worker.update(|state| state.phase = Some(phase));
                         }
                         ChatEvent::Loading { model, quant } => {
-                            let phase = format!("loading {model}:{quant}");
+                            let phase = trf("loading {model}", &[("model", &format!("{model}:{quant}"))]);
                             worker.update(|state| state.phase = Some(phase));
                         }
                         ChatEvent::Token { text } => worker.update(|state| {
@@ -280,7 +281,11 @@ impl Worker {
                                 let speed = stats
                                     .tokens_per_sec()
                                     .map_or(String::new(), |speed| format!(" · {speed:.1} tok/s"));
-                                let note = if downgraded { " · smaller tier" } else { "" };
+                                let note = if downgraded {
+                                    format!(" · {}", tr("smaller tier"))
+                                } else {
+                                    String::new()
+                                };
                                 Bubble::Assistant { text, via: format!("{model}:{quant}{speed}{note}") }
                             }
                             other => Bubble::Unanswered(other),
@@ -288,7 +293,7 @@ impl Worker {
                     }
                     // Stopped by the user: keep what was generated, marked as partial.
                     Ok(None) => {
-                        state.bubbles.push(Bubble::Assistant { text: partial, via: "stopped".into() })
+                        state.bubbles.push(Bubble::Assistant { text: partial, via: tr("stopped").into() })
                     }
                     Err(error) => {
                         state.bubbles.push(Bubble::Unanswered(Answer::Error { message: error.to_string() }))
