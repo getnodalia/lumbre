@@ -1,7 +1,7 @@
 //! Saves a picture of the window, for documentation and visual review.
 //!
 //! `LUMBRE_CAPTURE=/path/shot.bmp lumbre` renders the interface as it really is (live daemon
-//! state included), writes one frame and exits. `LUMBRE_CAPTURE_VIEW=models|privacy` picks the
+//! state included), writes one frame and exits. `LUMBRE_CAPTURE_VIEW=models|privacy|appearance` picks the
 //! view. Not used in normal operation.
 
 use std::io::Write;

@@ -6,6 +6,7 @@ use lumbre_api::{Answer, ModelInfo, Status};
 use lumbre_resources::{Pressure, Reason, Verdict};
 
 use crate::capture::Capture;
+use crate::icon::AppIcon;
 use crate::worker::{Bubble, Pull, State, Worker};
 
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -13,6 +14,7 @@ enum View {
     Chat,
     Models,
     Privacy,
+    Appearance,
 }
 
 pub struct Lumbre {
@@ -23,6 +25,7 @@ pub struct Lumbre {
     /// `None` is automatic selection.
     model: Option<String>,
     capture: Capture,
+    icon: AppIcon,
 }
 
 fn gib(bytes: u64) -> String {
@@ -59,10 +62,11 @@ fn card(ui: &mut Ui, fill: Color32, add: impl FnOnce(&mut Ui)) {
 }
 
 impl Lumbre {
-    pub fn new(ctx: egui::Context) -> Self {
+    pub fn new(ctx: egui::Context, icon: AppIcon) -> Self {
         let view = match Capture::view().as_deref() {
             Some("models") => View::Models,
             Some("privacy") => View::Privacy,
+            Some("appearance") => View::Appearance,
             _ => View::Chat,
         };
         Self {
@@ -72,6 +76,7 @@ impl Lumbre {
             search: String::new(),
             model: None,
             capture: Capture::from_env(),
+            icon,
         }
     }
 
@@ -156,8 +161,12 @@ impl Lumbre {
 
     fn top_bar(&mut self, ui: &mut Ui, state: &State) {
         ui.horizontal(|ui| {
-            for (view, label) in [(View::Chat, "Chat"), (View::Models, "Models"), (View::Privacy, "Privacy")]
-            {
+            for (view, label) in [
+                (View::Chat, "Chat"),
+                (View::Models, "Models"),
+                (View::Privacy, "Privacy"),
+                (View::Appearance, "Appearance"),
+            ] {
                 if ui.selectable_label(self.view == view, label).clicked() {
                     self.view = view;
                     self.worker.refresh();
@@ -481,6 +490,7 @@ impl eframe::App for Lumbre {
             });
         }
         CentralPanel::default().show(ui, |ui| match (state.daemon_running, self.view) {
+            (_, View::Appearance) => self.icon.ui(ui),
             (false, View::Privacy) => self.privacy(ui, &state),
             (false, _) => self.offline(ui, &state),
             (true, View::Chat) => self.chat(ui, &state),
