@@ -88,7 +88,8 @@ impl AppIcon {
                     Image::from_texture((drawing.id(), rect.size())).paint_at(ui, rect);
                     if on || response.hovered() || response.has_focus() {
                         let visuals = ui.visuals();
-                        let color = if on { visuals.selection.bg_fill } else { visuals.weak_text_color() };
+                        let color =
+                            if on { visuals.selection.stroke.color } else { visuals.weak_text_color() };
                         let ring = rect.expand(4.0);
                         ui.painter().rect_stroke(ring, 19.0, Stroke::new(2.0, color), StrokeKind::Middle);
                     }
