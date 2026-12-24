@@ -1,0 +1,85 @@
+available memory could not be read	無法讀取可用記憶體
+the system is short of memory	系統記憶體不足
+the system is critically short of memory	系統記憶體嚴重不足
+a model was just unloaded because memory ran short	因記憶體不足，剛剛卸載了一個模型
+running on battery	正在使用電池供電
+battery at {percent} %	電量 {percent} %
+`{name}` is using {cores} cores	`{name}` 正在使用 {cores} 個核心
+your limit of {size}	你的上限為 {size}
+the system limit of {size} for this session	本次工作階段的系統上限為 {size}
+saver mode	節能模式
+New conversation	新增對話
+Search conversations	搜尋對話
+No conversations yet.	還沒有對話。
+Nothing matches.	沒有符合的項目。
+Delete conversation	刪除對話
+memory unknown	記憶體未知
+no model loaded	未載入模型
+memory pressure	記憶體壓力
+critical memory pressure	記憶體嚴重壓力
+daemon {size}	常駐程式 {size}
+Mode: {mode}	模式：{mode}
+Automatic	自動
+Performance	效能
+Saver	節能
+Memory available: {available} of {total}	可用記憶體：{available} / {total}
+Budget for a model: {size} ({verdict})	模型預算：{size}（{verdict}）
+run	可執行
+use a smaller model	使用較小的模型
+wait	等待
+No limits apply.	沒有任何限制。
+Because: {reasons}	原因：{reasons}
+Chat	聊天
+Models	模型
+Privacy	隱私
+Not answered: nothing was loaded, to leave the computer to you.	未回覆：沒有載入任何模型，讓電腦保持空閒，交還給你。
+Why: {reasons}.	原因：{reasons}。
+Try again in about {secs} s.	約 {secs} 秒後再試。
+Not answered: no installed model fits right now.	未回覆：目前沒有已安裝的模型能容納。
+{detail} (budget {size}).	{detail}（預算 {size}）。
+Open Models	開啟模型
+Not answered: the inference backend is missing.	未回覆：缺少推論後端。
+Not answered: the request failed.	未回覆：請求失敗。
+Model	模型
+(no model installed; tools still answer)	（未安裝模型；工具仍可回覆）
+Ask something. Enter sends, Shift+Enter adds a line.	請輸入問題。按 Enter 傳送，Shift+Enter 換行。
+Stop	停止
+Send	傳送
+Ask for the time, a sum or a file and a tool answers at once, with no model.	詢問時間、加總或檔案，工具會立即回覆，無需模型。
+Anything else is routed to the smallest installed model that can handle it.	其他請求會交給能處理它的最小已安裝模型。
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} 參數 · {publisher}
+model card	模型卡片
+{size} on disk	磁碟占用 {size}
+≈ {size} in memory	≈ 記憶體占用 {size}
+Estimated from the file size and the configured context; not yet a measurement.	依檔案大小與設定的上下文估算，尚非實測值。
+does not fit right now	目前放不下
+Dismiss	關閉
+Remove	移除
+installed	已安裝
+Download	下載
+Downloads {size} from the address below and checks its SHA-256 before installing.	將從下方位址下載 {size}，安裝前會驗證 SHA-256。
+Right now a model may use up to {budget} ({available} of {total} memory available).	目前模型最多可使用 {budget}（可用記憶體 {available} / {total}）。
+Limited because: {reasons}.	受限原因：{reasons}。
+Loaded: {model} {quant} — idle {secs} s.	已載入：{model} {quant} — 閒置 {secs} 秒。
+Unload now	立即卸載
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	開放權重模型。在你按下「下載」之前不會下載任何內容；檔案會存到 Lumbre 資料資料夾。
+Where it runs	執行位置
+On this computer. There is no account, no telemetry and no cloud service.	在本機執行。沒有帳號、沒有遙測，也沒有雲端服務。
+Network	網路
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre 只在下載你所選的模型時連線網際網路，位址顯示在「下載」按鈕上。
+Local API	本機 API
+Loopback only, protected by a token only your user can read: {path}	僅限回送位址，由只有你的使用者可讀取的權杖保護：{path}
+Conversations	對話
+Plain JSON files in {path}	{path} 中的純 JSON 檔案
+Stored in {path}	儲存於 {path}
+Files	檔案
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	檔案搜尋只讀取檔名，且僅限 {path} 中 `search_roots` 所列的資料夾。預設未設定任何資料夾。
+Daemon	常駐程式
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · 已執行 {secs} 秒
+The Lumbre daemon is not running	Lumbre 常駐程式未在執行
+Start it	啟動
+It uses a few megabytes while idle and loads a model only when a request needs one.	閒置時只佔用幾 MB，只有請求需要時才載入模型。
+routing	路由
+loading {model}	正在載入 {model}
+stopped	已停止
+smaller tier	較小的層級

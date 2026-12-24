@@ -1,0 +1,85 @@
+available memory could not be read	verfügbarer Speicher konnte nicht gelesen werden
+the system is short of memory	dem System geht der Speicher aus
+the system is critically short of memory	dem System geht der Speicher kritisch aus
+a model was just unloaded because memory ran short	ein Modell wurde gerade entladen, weil der Speicher knapp wurde
+running on battery	läuft im Akkubetrieb
+battery at {percent} %	Akku bei {percent} %
+`{name}` is using {cores} cores	`{name}` nutzt {cores} Kerne
+your limit of {size}	Ihr Limit von {size}
+the system limit of {size} for this session	das Systemlimit von {size} für diese Sitzung
+saver mode	Sparmodus
+New conversation	Neue Unterhaltung
+Search conversations	Unterhaltungen durchsuchen
+No conversations yet.	Noch keine Unterhaltungen.
+Nothing matches.	Keine Treffer.
+Delete conversation	Unterhaltung löschen
+memory unknown	Speicher unbekannt
+no model loaded	kein Modell geladen
+memory pressure	Speicherdruck
+critical memory pressure	kritischer Speicherdruck
+daemon {size}	Dienst {size}
+Mode: {mode}	Modus: {mode}
+Automatic	Automatisch
+Performance	Leistung
+Saver	Sparen
+Memory available: {available} of {total}	Verfügbarer Speicher: {available} von {total}
+Budget for a model: {size} ({verdict})	Budget für ein Modell: {size} ({verdict})
+run	ausführen
+use a smaller model	kleineres Modell verwenden
+wait	warten
+No limits apply.	Keine Limits aktiv.
+Because: {reasons}	Grund: {reasons}
+Chat	Chat
+Models	Modelle
+Privacy	Datenschutz
+Not answered: nothing was loaded, to leave the computer to you.	Nicht beantwortet: Es wurde nichts geladen, damit der Computer frei bleibt.
+Why: {reasons}.	Warum: {reasons}.
+Try again in about {secs} s.	Versuchen Sie es in etwa {secs} s erneut.
+Not answered: no installed model fits right now.	Nicht beantwortet: Derzeit passt kein installiertes Modell.
+{detail} (budget {size}).	{detail} (Budget {size}).
+Open Models	Modelle öffnen
+Not answered: the inference backend is missing.	Nicht beantwortet: Das Inferenz-Backend fehlt.
+Not answered: the request failed.	Nicht beantwortet: Die Anfrage ist fehlgeschlagen.
+Model	Modell
+(no model installed; tools still answer)	(kein Modell installiert; Werkzeuge antworten trotzdem)
+Ask something. Enter sends, Shift+Enter adds a line.	Stellen Sie eine Frage. Eingabe sendet, Umschalt+Eingabe fügt eine Zeile hinzu.
+Stop	Stopp
+Send	Senden
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Nach Uhrzeit, Summe oder Datei fragen: Ein Werkzeug antwortet sofort, ganz ohne Modell.
+Anything else is routed to the smallest installed model that can handle it.	Alles andere wird an das kleinste installierte Modell weitergeleitet, das es bearbeiten kann.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} Parameter · {publisher}
+model card	Modellkarte
+{size} on disk	{size} auf dem Datenträger
+≈ {size} in memory	≈ {size} im Speicher
+Estimated from the file size and the configured context; not yet a measurement.	Geschätzt aus der Dateigröße und dem konfigurierten Kontext; noch keine Messung.
+does not fit right now	passt derzeit nicht
+Dismiss	Schließen
+Remove	Entfernen
+installed	installiert
+Download	Herunterladen
+Downloads {size} from the address below and checks its SHA-256 before installing.	Lädt {size} von der unten stehenden Adresse herunter und prüft vor der Installation die SHA-256-Summe.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Derzeit darf ein Modell bis zu {budget} nutzen ({available} von {total} Speicher verfügbar).
+Limited because: {reasons}.	Begrenzt, weil: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Geladen: {model} {quant}, inaktiv seit {secs} s.
+Unload now	Jetzt entladen
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modelle mit offenen Gewichten. Nichts wird heruntergeladen, bevor Sie auf Herunterladen drücken; Dateien landen im Datenordner von Lumbre.
+Where it runs	Ausführungsort
+On this computer. There is no account, no telemetry and no cloud service.	Auf diesem Computer. Kein Konto, keine Telemetrie und kein Cloud-Dienst.
+Network	Netzwerk
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre verbindet sich nur mit dem Internet, um ein von Ihnen gewünschtes Modell herunterzuladen, von der Adresse auf der Schaltfläche Herunterladen.
+Local API	Lokale API
+Loopback only, protected by a token only your user can read: {path}	Nur Loopback, geschützt durch ein Token, das nur Ihr Benutzer lesen kann: {path}
+Conversations	Unterhaltungen
+Plain JSON files in {path}	Einfache JSON-Dateien in {path}
+Stored in {path}	Gespeichert in {path}
+Files	Dateien
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Die Dateisuche liest nur Dateinamen und nur in den unter `search_roots` in {path} aufgeführten Ordnern. Standardmäßig ist keiner eingerichtet.
+Daemon	Dienst
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · läuft seit {secs} s
+The Lumbre daemon is not running	Der Lumbre-Dienst läuft nicht
+Start it	Starten
+It uses a few megabytes while idle and loads a model only when a request needs one.	Im Leerlauf werden nur wenige Megabyte belegt; ein Modell wird erst geladen, wenn eine Anfrage es braucht.
+routing	Weiterleitung
+loading {model}	lädt {model}
+stopped	angehalten
+smaller tier	kleinere Stufe

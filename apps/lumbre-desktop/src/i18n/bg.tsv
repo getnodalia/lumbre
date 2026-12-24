@@ -1,0 +1,85 @@
+available memory could not be read	наличната памет не можа да бъде прочетена
+the system is short of memory	в системата има малко памет
+the system is critically short of memory	в системата има критично малко памет
+a model was just unloaded because memory ran short	един модел беше освободен, защото паметта свърши
+running on battery	работи на батерия
+battery at {percent} %	батерия {percent} %
+`{name}` is using {cores} cores	`{name}` използва {cores} ядра
+your limit of {size}	вашият лимит от {size}
+the system limit of {size} for this session	системният лимит от {size} за тази сесия
+saver mode	режим на пестене
+New conversation	Нов разговор
+Search conversations	Търсене в разговорите
+No conversations yet.	Все още няма разговори.
+Nothing matches.	Няма съвпадения.
+Delete conversation	Изтриване на разговора
+memory unknown	паметта е неизвестна
+no model loaded	няма зареден модел
+memory pressure	натиск върху паметта
+critical memory pressure	критичен натиск върху паметта
+daemon {size}	демон {size}
+Mode: {mode}	Режим: {mode}
+Automatic	Автоматичен
+Performance	Производителност
+Saver	Пестене
+Memory available: {available} of {total}	Налична памет: {available} от {total}
+Budget for a model: {size} ({verdict})	Бюджет за модел: {size} ({verdict})
+run	стартира
+use a smaller model	използвай по-малък модел
+wait	изчакай
+No limits apply.	Няма приложими лимити.
+Because: {reasons}	Защото: {reasons}
+Chat	Чат
+Models	Модели
+Privacy	Поверителност
+Not answered: nothing was loaded, to leave the computer to you.	Без отговор: нищо не беше заредено, за да остане компютърът на ваше разположение.
+Why: {reasons}.	Причина: {reasons}.
+Try again in about {secs} s.	Опитайте отново след около {secs} s.
+Not answered: no installed model fits right now.	Без отговор: в момента никой инсталиран модел не се побира.
+{detail} (budget {size}).	{detail} (бюджет {size}).
+Open Models	Отвори моделите
+Not answered: the inference backend is missing.	Без отговор: липсва машината за извод.
+Not answered: the request failed.	Без отговор: заявката не успя.
+Model	Модел
+(no model installed; tools still answer)	(няма инсталиран модел; инструментите все пак отговарят)
+Ask something. Enter sends, Shift+Enter adds a line.	Задайте въпрос. Enter изпраща, Shift+Enter добавя ред.
+Stop	Спри
+Send	Изпрати
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Попитайте за часа, сбор или файл и инструмент отговаря веднага, без модел.
+Anything else is routed to the smallest installed model that can handle it.	Всичко останало се насочва към най-малкия инсталиран модел, който може да го обработи.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} параметри · {publisher}
+model card	карта на модела
+{size} on disk	{size} на диска
+≈ {size} in memory	≈ {size} в паметта
+Estimated from the file size and the configured context; not yet a measurement.	Оценено по размера на файла и зададения контекст; още не е измерване.
+does not fit right now	не се побира в момента
+Dismiss	Затвори
+Remove	Премахни
+installed	инсталиран
+Download	Изтегли
+Downloads {size} from the address below and checks its SHA-256 before installing.	Изтегля {size} от адреса по-долу и проверява SHA-256 преди инсталиране.
+Right now a model may use up to {budget} ({available} of {total} memory available).	В момента моделът може да използва до {budget} ({available} от {total} налична памет).
+Limited because: {reasons}.	Ограничено, защото: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Зареден: {model} {quant} — неактивен {secs} s.
+Unload now	Освободи сега
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Модели с отворени тегла. Нищо не се изтегля, докато не натиснете Изтегли; файловете отиват в папката с данни на Lumbre.
+Where it runs	Къде работи
+On this computer. There is no account, no telemetry and no cloud service.	На този компютър. Без акаунт, без телеметрия и без облачна услуга.
+Network	Мрежа
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre се свързва с интернет само за да изтегли модел, който сте поискали, от адреса на бутона Изтегли.
+Local API	Локален API
+Loopback only, protected by a token only your user can read: {path}	Само loopback, защитен с токен, който може да се чете само от вашия потребител: {path}
+Conversations	Разговори
+Plain JSON files in {path}	Обикновени JSON файлове в {path}
+Stored in {path}	Съхранено в {path}
+Files	Файлове
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Търсенето на файлове чете само имена на файлове и само в папките, изброени в `search_roots` в {path}. По подразбиране не е настроена нито една.
+Daemon	Демон
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · работи {secs} s
+The Lumbre daemon is not running	Демонът на Lumbre не работи
+Start it	Стартирай го
+It uses a few megabytes while idle and loads a model only when a request needs one.	В покой използва няколко мегабайта и зарежда модел само когато заявка го изисква.
+routing	маршрутизиране
+loading {model}	зареждане на {model}
+stopped	спрян
+smaller tier	по-малко ниво

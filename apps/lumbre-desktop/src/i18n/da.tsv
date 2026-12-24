@@ -1,0 +1,85 @@
+available memory could not be read	tilgængelig hukommelse kunne ikke læses
+the system is short of memory	systemet har lidt hukommelse
+the system is critically short of memory	systemet har kritisk lidt hukommelse
+a model was just unloaded because memory ran short	en model blev lige frigjort, fordi hukommelsen løb tør
+running on battery	kører på batteri
+battery at {percent} %	batteri på {percent} %
+`{name}` is using {cores} cores	`{name}` bruger {cores} kerner
+your limit of {size}	din grænse på {size}
+the system limit of {size} for this session	systemgrænsen på {size} for denne session
+saver mode	sparetilstand
+New conversation	Ny samtale
+Search conversations	Søg i samtaler
+No conversations yet.	Ingen samtaler endnu.
+Nothing matches.	Ingen resultater.
+Delete conversation	Slet samtale
+memory unknown	hukommelse ukendt
+no model loaded	ingen model indlæst
+memory pressure	hukommelsespres
+critical memory pressure	kritisk hukommelsespres
+daemon {size}	daemon {size}
+Mode: {mode}	Tilstand: {mode}
+Automatic	Automatisk
+Performance	Ydelse
+Saver	Spar
+Memory available: {available} of {total}	Tilgængelig hukommelse: {available} af {total}
+Budget for a model: {size} ({verdict})	Budget for en model: {size} ({verdict})
+run	kør
+use a smaller model	brug en mindre model
+wait	vent
+No limits apply.	Ingen grænser gælder.
+Because: {reasons}	Fordi: {reasons}
+Chat	Chat
+Models	Modeller
+Privacy	Privatliv
+Not answered: nothing was loaded, to leave the computer to you.	Ikke besvaret: intet blev indlæst, så computeren er din.
+Why: {reasons}.	Hvorfor: {reasons}.
+Try again in about {secs} s.	Prøv igen om ca. {secs} s.
+Not answered: no installed model fits right now.	Ikke besvaret: ingen installeret model passer lige nu.
+{detail} (budget {size}).	{detail} (budget {size}).
+Open Models	Åbn modeller
+Not answered: the inference backend is missing.	Ikke besvaret: inferensmotoren mangler.
+Not answered: the request failed.	Ikke besvaret: anmodningen mislykkedes.
+Model	Model
+(no model installed; tools still answer)	(ingen model installeret; værktøjer svarer stadig)
+Ask something. Enter sends, Shift+Enter adds a line.	Stil et spørgsmål. Enter sender, Shift+Enter tilføjer en linje.
+Stop	Stop
+Send	Send
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Spørg om klokkeslæt, en sum eller en fil, og et værktøj svarer med det samme, uden model.
+Anything else is routed to the smallest installed model that can handle it.	Alt andet sendes til den mindste installerede model, der kan klare det.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametre · {publisher}
+model card	modelkort
+{size} on disk	{size} på disken
+≈ {size} in memory	≈ {size} i hukommelsen
+Estimated from the file size and the configured context; not yet a measurement.	Estimeret ud fra filstørrelsen og den indstillede kontekst; ikke en måling endnu.
+does not fit right now	passer ikke lige nu
+Dismiss	Afvis
+Remove	Fjern
+installed	installeret
+Download	Hent
+Downloads {size} from the address below and checks its SHA-256 before installing.	Henter {size} fra adressen nedenfor og kontrollerer SHA-256, før den installeres.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Lige nu må en model bruge op til {budget} ({available} af {total} hukommelse ledig).
+Limited because: {reasons}.	Begrænset, fordi: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Indlæst: {model} {quant} — inaktiv i {secs} s.
+Unload now	Frigør nu
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modeller med åbne vægte. Intet hentes, før du trykker på Hent; filer gemmes i Lumbres datamappe.
+Where it runs	Hvor den kører
+On this computer. There is no account, no telemetry and no cloud service.	På denne computer. Ingen konto, ingen telemetri og ingen cloudtjeneste.
+Network	Netværk
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre forbinder kun til internettet for at hente en model, du har bedt om, fra adressen på knappen Hent.
+Local API	Lokal API
+Loopback only, protected by a token only your user can read: {path}	Kun loopback, beskyttet af et token, som kun din bruger kan læse: {path}
+Conversations	Samtaler
+Plain JSON files in {path}	Almindelige JSON-filer i {path}
+Stored in {path}	Gemt i {path}
+Files	Filer
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Filsøgning læser kun filnavne, og kun i mapperne under `search_roots` i {path}. Ingen er sat op som standard.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · oppe i {secs} s
+The Lumbre daemon is not running	Lumbre-daemonen kører ikke
+Start it	Start den
+It uses a few megabytes while idle and loads a model only when a request needs one.	Den bruger nogle få megabyte i hvile og indlæser kun en model, når en anmodning har brug for den.
+routing	routing
+loading {model}	indlæser {model}
+stopped	stoppet
+smaller tier	mindre niveau

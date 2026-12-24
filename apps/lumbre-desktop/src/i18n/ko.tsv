@@ -1,0 +1,85 @@
+available memory could not be read	사용 가능한 메모리를 읽을 수 없습니다
+the system is short of memory	시스템 메모리가 부족합니다
+the system is critically short of memory	시스템 메모리가 매우 부족합니다
+a model was just unloaded because memory ran short	메모리가 부족해 모델이 방금 언로드되었습니다
+running on battery	배터리로 실행 중
+battery at {percent} %	배터리 {percent} %
+`{name}` is using {cores} cores	`{name}`이(가) 코어 {cores}개 사용 중
+your limit of {size}	사용 한도 {size}
+the system limit of {size} for this session	이 세션의 시스템 한도 {size}
+saver mode	절전 모드
+New conversation	새 대화
+Search conversations	대화 검색
+No conversations yet.	아직 대화가 없습니다.
+Nothing matches.	일치하는 항목이 없습니다.
+Delete conversation	대화 삭제
+memory unknown	메모리 알 수 없음
+no model loaded	로드된 모델 없음
+memory pressure	메모리 부족 압박
+critical memory pressure	메모리 심각한 부족 압박
+daemon {size}	데몬 {size}
+Mode: {mode}	모드: {mode}
+Automatic	자동
+Performance	성능
+Saver	절전
+Memory available: {available} of {total}	사용 가능한 메모리: {available} / {total}
+Budget for a model: {size} ({verdict})	모델 예산: {size} ({verdict})
+run	실행
+use a smaller model	더 작은 모델 사용
+wait	대기
+No limits apply.	적용된 제한이 없습니다.
+Because: {reasons}	이유: {reasons}
+Chat	채팅
+Models	모델
+Privacy	개인정보 보호
+Not answered: nothing was loaded, to leave the computer to you.	응답하지 않음: 컴퓨터를 사용자에게 남겨 두도록 아무 모델도 로드하지 않았습니다.
+Why: {reasons}.	이유: {reasons}.
+Try again in about {secs} s.	약 {secs}초 후에 다시 시도하세요.
+Not answered: no installed model fits right now.	응답하지 않음: 지금은 설치된 모델 중 맞는 것이 없습니다.
+{detail} (budget {size}).	{detail} (예산 {size}).
+Open Models	모델 열기
+Not answered: the inference backend is missing.	응답하지 않음: 추론 백엔드가 없습니다.
+Not answered: the request failed.	응답하지 않음: 요청이 실패했습니다.
+Model	모델
+(no model installed; tools still answer)	(설치된 모델 없음; 도구는 계속 응답합니다)
+Ask something. Enter sends, Shift+Enter adds a line.	무엇이든 물어보세요. Enter로 보내고 Shift+Enter로 줄을 바꿉니다.
+Stop	중지
+Send	보내기
+Ask for the time, a sum or a file and a tool answers at once, with no model.	시간, 합계 또는 파일을 물으면 모델 없이 도구가 즉시 답합니다.
+Anything else is routed to the smallest installed model that can handle it.	그 밖의 요청은 처리할 수 있는 가장 작은 설치된 모델로 전달됩니다.
+{tier} · {parameters} parameters · {publisher}	{tier} · 매개변수 {parameters} · {publisher}
+model card	모델 카드
+{size} on disk	디스크에 {size}
+≈ {size} in memory	≈ 메모리에 {size}
+Estimated from the file size and the configured context; not yet a measurement.	파일 크기와 설정된 컨텍스트로 추정한 값이며, 아직 측정값이 아닙니다.
+does not fit right now	지금은 맞지 않음
+Dismiss	닫기
+Remove	제거
+installed	설치됨
+Download	다운로드
+Downloads {size} from the address below and checks its SHA-256 before installing.	아래 주소에서 {size}을(를) 받고, 설치 전에 SHA-256을 확인합니다.
+Right now a model may use up to {budget} ({available} of {total} memory available).	지금은 모델이 최대 {budget}까지 사용할 수 있습니다(사용 가능한 메모리 {available} / {total}).
+Limited because: {reasons}.	제한 이유: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	로드됨: {model} {quant} — {secs}초 유휴 상태.
+Unload now	지금 언로드
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	오픈 웨이트 모델입니다. 다운로드를 누르기 전에는 아무것도 받지 않으며, 파일은 Lumbre 데이터 폴더에 저장됩니다.
+Where it runs	실행 위치
+On this computer. There is no account, no telemetry and no cloud service.	이 컴퓨터에서 실행됩니다. 계정, 텔레메트리, 클라우드 서비스가 없습니다.
+Network	네트워크
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre는 사용자가 요청한 모델을 내려받을 때만 인터넷에 연결하며, 주소는 다운로드 버튼에 표시됩니다.
+Local API	로컬 API
+Loopback only, protected by a token only your user can read: {path}	루프백 전용이며, 사용자만 읽을 수 있는 토큰으로 보호됩니다: {path}
+Conversations	대화
+Plain JSON files in {path}	{path}에 있는 일반 JSON 파일
+Stored in {path}	{path}에 저장됨
+Files	파일
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	파일 검색은 파일 이름만 읽으며, {path}의 `search_roots`에 나열된 폴더에서만 검색합니다. 기본적으로 설정된 폴더는 없습니다.
+Daemon	데몬
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · {secs}초 동안 실행 중
+The Lumbre daemon is not running	Lumbre 데몬이 실행 중이 아닙니다
+Start it	시작
+It uses a few megabytes while idle and loads a model only when a request needs one.	유휴 상태에서는 몇 MB만 사용하며, 요청이 필요할 때만 모델을 로드합니다.
+routing	라우팅
+loading {model}	{model} 로드 중
+stopped	중지됨
+smaller tier	더 작은 등급

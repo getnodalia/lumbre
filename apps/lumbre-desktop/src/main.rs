@@ -6,21 +6,22 @@
 
 mod app;
 mod capture;
-mod icon;
+mod i18n;
 mod worker;
 
+use nodalia_app_icon::{apps::LUMBRE, Chooser};
 use nodalia_theme::for_egui::{apply_system, Appearance};
 use nodalia_theme::Accent;
 
 fn main() -> eframe::Result {
-    let icon = icon::AppIcon::load(lumbre_api::Paths::discover().config_dir);
+    let icon = Chooser::load(&LUMBRE, Some(lumbre_api::Paths::discover().config_dir));
     let options = eframe::NativeOptions {
         viewport: eframe::egui::ViewportBuilder::default()
             .with_title("Lumbre")
             .with_app_id("com.nodalia.Lumbre")
             .with_inner_size([1040.0, 700.0])
             .with_min_inner_size([640.0, 420.0])
-            .with_icon(icon.window()),
+            .with_icon(icon.window_icon()),
         ..Default::default()
     };
     eframe::run_native(
@@ -33,8 +34,10 @@ fn main() -> eframe::Result {
                 &creation.egui_ctx,
                 &Appearance { accent: Accent::Nodalia, ..Appearance::default() },
             );
-            icon.start();
-            Ok(Box::new(app::Lumbre::new(creation.egui_ctx.clone(), icon)))
+            if let Err(error) = icon.install(&creation.egui_ctx) {
+                eprintln!("lumbre: the chosen icon could not be shown: {error}");
+            }
+            Ok(Box::new(app::Lumbre::new(creation.egui_ctx.clone())))
         }),
     )
 }

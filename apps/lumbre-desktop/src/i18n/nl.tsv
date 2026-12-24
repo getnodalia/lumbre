@@ -1,0 +1,85 @@
+available memory could not be read	beschikbaar geheugen kon niet worden gelezen
+the system is short of memory	het systeem heeft weinig geheugen
+the system is critically short of memory	het systeem heeft kritiek weinig geheugen
+a model was just unloaded because memory ran short	een model is net ontladen omdat het geheugen opraakte
+running on battery	draait op de batterij
+battery at {percent} %	batterij op {percent} %
+`{name}` is using {cores} cores	`{name}` gebruikt {cores} kernen
+your limit of {size}	je limiet van {size}
+the system limit of {size} for this session	de systeemlimiet van {size} voor deze sessie
+saver mode	zuinigmodus
+New conversation	Nieuw gesprek
+Search conversations	Gesprekken zoeken
+No conversations yet.	Nog geen gesprekken.
+Nothing matches.	Geen resultaten.
+Delete conversation	Gesprek verwijderen
+memory unknown	geheugen onbekend
+no model loaded	geen model geladen
+memory pressure	geheugendruk
+critical memory pressure	kritieke geheugendruk
+daemon {size}	daemon {size}
+Mode: {mode}	Modus: {mode}
+Automatic	Automatisch
+Performance	Prestaties
+Saver	Zuinig
+Memory available: {available} of {total}	Beschikbaar geheugen: {available} van {total}
+Budget for a model: {size} ({verdict})	Budget voor een model: {size} ({verdict})
+run	uitvoeren
+use a smaller model	gebruik een kleiner model
+wait	wachten
+No limits apply.	Er gelden geen limieten.
+Because: {reasons}	Omdat: {reasons}
+Chat	Chat
+Models	Modellen
+Privacy	Privacy
+Not answered: nothing was loaded, to leave the computer to you.	Niet beantwoord: er is niets geladen, zodat de computer vrij blijft.
+Why: {reasons}.	Waarom: {reasons}.
+Try again in about {secs} s.	Probeer het over ongeveer {secs} s opnieuw.
+Not answered: no installed model fits right now.	Niet beantwoord: momenteel past geen geïnstalleerd model.
+{detail} (budget {size}).	{detail} (budget {size}).
+Open Models	Modellen openen
+Not answered: the inference backend is missing.	Niet beantwoord: de inferentiebackend ontbreekt.
+Not answered: the request failed.	Niet beantwoord: het verzoek is mislukt.
+Model	Model
+(no model installed; tools still answer)	(geen model geïnstalleerd; tools antwoorden wel)
+Ask something. Enter sends, Shift+Enter adds a line.	Stel een vraag. Enter verstuurt, Shift+Enter voegt een regel toe.
+Stop	Stoppen
+Send	Verzenden
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Vraag naar de tijd, een som of een bestand en een tool antwoordt meteen, zonder model.
+Anything else is routed to the smallest installed model that can handle it.	Al het andere gaat naar het kleinste geïnstalleerde model dat het aankan.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parameters · {publisher}
+model card	modelkaart
+{size} on disk	{size} op schijf
+≈ {size} in memory	≈ {size} in geheugen
+Estimated from the file size and the configured context; not yet a measurement.	Geschat op basis van de bestandsgrootte en de ingestelde context; nog geen meting.
+does not fit right now	past nu niet
+Dismiss	Sluiten
+Remove	Verwijderen
+installed	geïnstalleerd
+Download	Downloaden
+Downloads {size} from the address below and checks its SHA-256 before installing.	Haalt {size} op van het onderstaande adres en controleert de SHA-256 voordat het wordt geïnstalleerd.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Op dit moment mag een model maximaal {budget} gebruiken ({available} van {total} geheugen beschikbaar).
+Limited because: {reasons}.	Beperkt omdat: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Geladen: {model} {quant}, inactief {secs} s.
+Unload now	Nu ontladen
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modellen met open gewichten. Er wordt niets gedownload tot je op Downloaden drukt; bestanden gaan naar de datamap van Lumbre.
+Where it runs	Waar het draait
+On this computer. There is no account, no telemetry and no cloud service.	Op deze computer. Geen account, geen telemetrie en geen clouddienst.
+Network	Netwerk
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre maakt alleen verbinding met internet om een model te downloaden dat je hebt gevraagd, van het adres op de knop Downloaden.
+Local API	Lokale API
+Loopback only, protected by a token only your user can read: {path}	Alleen loopback, beschermd door een token dat alleen jouw gebruiker kan lezen: {path}
+Conversations	Gesprekken
+Plain JSON files in {path}	Gewone JSON-bestanden in {path}
+Stored in {path}	Opgeslagen in {path}
+Files	Bestanden
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Bestandszoeken leest alleen bestandsnamen, en alleen in de mappen die onder `search_roots` in {path} staan. Standaard is er geen ingesteld.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · actief {secs} s
+The Lumbre daemon is not running	De Lumbre-daemon draait niet
+Start it	Starten
+It uses a few megabytes while idle and loads a model only when a request needs one.	Hij gebruikt enkele megabytes in rust en laadt alleen een model wanneer een verzoek dat nodig heeft.
+routing	routering
+loading {model}	{model} laden
+stopped	gestopt
+smaller tier	kleinere laag

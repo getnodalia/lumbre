@@ -1,0 +1,85 @@
+available memory could not be read	Không đọc được bộ nhớ khả dụng
+the system is short of memory	Hệ thống sắp hết bộ nhớ
+the system is critically short of memory	Hệ thống đang thiếu bộ nhớ nghiêm trọng
+a model was just unloaded because memory ran short	Một mô hình vừa được gỡ khỏi bộ nhớ vì bộ nhớ cạn
+running on battery	Đang chạy bằng pin
+battery at {percent} %	Pin còn {percent} %
+`{name}` is using {cores} cores	`{name}` đang dùng {cores} lõi
+your limit of {size}	Giới hạn của bạn là {size}
+the system limit of {size} for this session	Giới hạn hệ thống {size} cho phiên này
+saver mode	chế độ tiết kiệm
+New conversation	Cuộc trò chuyện mới
+Search conversations	Tìm cuộc trò chuyện
+No conversations yet.	Chưa có cuộc trò chuyện nào.
+Nothing matches.	Không có kết quả khớp.
+Delete conversation	Xóa cuộc trò chuyện
+memory unknown	không rõ bộ nhớ
+no model loaded	chưa tải mô hình nào
+memory pressure	áp lực bộ nhớ
+critical memory pressure	áp lực bộ nhớ nghiêm trọng
+daemon {size}	daemon {size}
+Mode: {mode}	Chế độ: {mode}
+Automatic	Tự động
+Performance	Hiệu năng
+Saver	Tiết kiệm
+Memory available: {available} of {total}	Bộ nhớ khả dụng: {available} trên {total}
+Budget for a model: {size} ({verdict})	Ngân sách cho một mô hình: {size} ({verdict})
+run	chạy
+use a smaller model	dùng mô hình nhỏ hơn
+wait	chờ
+No limits apply.	Không áp dụng giới hạn nào.
+Because: {reasons}	Vì: {reasons}
+Chat	Trò chuyện
+Models	Mô hình
+Privacy	Quyền riêng tư
+Not answered: nothing was loaded, to leave the computer to you.	Chưa trả lời: chưa tải mô hình nào, để máy tính vẫn thuộc về bạn.
+Why: {reasons}.	Lý do: {reasons}.
+Try again in about {secs} s.	Thử lại sau khoảng {secs} giây.
+Not answered: no installed model fits right now.	Chưa trả lời: hiện không có mô hình đã cài nào vừa đủ.
+{detail} (budget {size}).	{detail} (ngân sách {size}).
+Open Models	Mở Mô hình
+Not answered: the inference backend is missing.	Chưa trả lời: thiếu bộ suy luận.
+Not answered: the request failed.	Chưa trả lời: yêu cầu thất bại.
+Model	Mô hình
+(no model installed; tools still answer)	(chưa cài mô hình; công cụ vẫn trả lời)
+Ask something. Enter sends, Shift+Enter adds a line.	Hãy hỏi điều gì đó. Enter để gửi, Shift+Enter để xuống dòng.
+Stop	Dừng
+Send	Gửi
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Hỏi giờ, phép cộng hoặc một tệp, công cụ trả lời ngay, không cần mô hình.
+Anything else is routed to the smallest installed model that can handle it.	Mọi yêu cầu khác được chuyển đến mô hình đã cài nhỏ nhất có thể xử lý nó.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} tham số · {publisher}
+model card	thẻ mô hình
+{size} on disk	{size} trên đĩa
+≈ {size} in memory	≈ {size} trong bộ nhớ
+Estimated from the file size and the configured context; not yet a measurement.	Ước tính từ kích thước tệp và ngữ cảnh đã cấu hình; chưa phải số đo thực tế.
+does not fit right now	hiện không vừa
+Dismiss	Đóng
+Remove	Gỡ
+installed	đã cài
+Download	Tải xuống
+Downloads {size} from the address below and checks its SHA-256 before installing.	Tải {size} từ địa chỉ bên dưới và kiểm tra SHA-256 trước khi cài.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Lúc này một mô hình có thể dùng tối đa {budget} (bộ nhớ khả dụng {available} trên {total}).
+Limited because: {reasons}.	Bị giới hạn vì: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Đã tải: {model} {quant} — nhàn rỗi {secs} giây.
+Unload now	Gỡ ngay
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Mô hình trọng số mở. Không có gì được tải xuống cho đến khi bạn nhấn Tải xuống; tệp lưu trong thư mục dữ liệu của Lumbre.
+Where it runs	Chạy ở đâu
+On this computer. There is no account, no telemetry and no cloud service.	Trên máy tính này. Không có tài khoản, không thu thập dữ liệu và không có dịch vụ đám mây.
+Network	Mạng
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre chỉ kết nối internet để tải mô hình bạn yêu cầu, từ địa chỉ hiển thị trên nút Tải xuống.
+Local API	API cục bộ
+Loopback only, protected by a token only your user can read: {path}	Chỉ loopback, được bảo vệ bằng mã thông báo mà chỉ người dùng của bạn đọc được: {path}
+Conversations	Cuộc trò chuyện
+Plain JSON files in {path}	Tệp JSON thuần trong {path}
+Stored in {path}	Lưu trong {path}
+Files	Tệp
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Tìm tệp chỉ đọc tên tệp, và chỉ trong các thư mục liệt kê dưới `search_roots` trong {path}. Mặc định chưa cấu hình thư mục nào.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · đã chạy {secs} giây
+The Lumbre daemon is not running	Daemon Lumbre chưa chạy
+Start it	Khởi động
+It uses a few megabytes while idle and loads a model only when a request needs one.	Khi rảnh nó chỉ dùng vài megabyte và chỉ tải mô hình khi có yêu cầu cần đến.
+routing	định tuyến
+loading {model}	đang tải {model}
+stopped	đã dừng
+smaller tier	bậc nhỏ hơn

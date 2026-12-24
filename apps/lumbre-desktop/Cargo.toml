@@ -15,11 +15,13 @@ path = "src/main.rs"
 [dependencies]
 lumbre-api.workspace = true
 lumbre-resources.workspace = true
-eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "wayland", "x11"] }
+# The system language when no locale variable is set (macOS, Windows).
+sys-locale = "0.3"
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "wayland", "x11", "system_fonts"] }
 # Nodalia Design Language: tokens and the egui style built from them.
-nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "f12b0c4e62f3be1374594b6a248363a4652ac58e", features = ["egui"] }
-# The icon in its three drawings, and showing the chosen one in the dock.
-nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev = "39bd314b7a2cb09b6634251e7f200e9ddbad7ec3" }
+nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979", features = ["egui"] }
+# The icon in its three drawings, the choice and its control.
+nodalia-app-icon = { git = "https://github.com/getnodalia/nodalia-design", rev = "39bd314b7a2cb09b6634251e7f200e9ddbad7ec3", features = ["egui"] }
 
 [lints]
 workspace = true

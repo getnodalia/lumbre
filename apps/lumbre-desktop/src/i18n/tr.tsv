@@ -1,0 +1,85 @@
+available memory could not be read	Kullanılabilir bellek okunamadı
+the system is short of memory	Sistemde bellek azalıyor
+the system is critically short of memory	Sistemde bellek kritik düzeyde azaldı
+a model was just unloaded because memory ran short	Bellek azaldığı için bir model az önce kaldırıldı
+running on battery	Pilde çalışıyor
+battery at {percent} %	Pil: {percent} %
+`{name}` is using {cores} cores	`{name}` {cores} çekirdek kullanıyor
+your limit of {size}	Sınırınız: {size}
+the system limit of {size} for this session	Bu oturum için sistem sınırı: {size}
+saver mode	tasarruf modu
+New conversation	Yeni sohbet
+Search conversations	Sohbetlerde ara
+No conversations yet.	Henüz sohbet yok.
+Nothing matches.	Eşleşen bir şey yok.
+Delete conversation	Sohbeti sil
+memory unknown	bellek bilinmiyor
+no model loaded	yüklü model yok
+memory pressure	bellek baskısı
+critical memory pressure	kritik bellek baskısı
+daemon {size}	daemon {size}
+Mode: {mode}	Mod: {mode}
+Automatic	Otomatik
+Performance	Performans
+Saver	Tasarruf
+Memory available: {available} of {total}	Kullanılabilir bellek: {available} / {total}
+Budget for a model: {size} ({verdict})	Model için bütçe: {size} ({verdict})
+run	çalıştır
+use a smaller model	daha küçük bir model kullan
+wait	bekle
+No limits apply.	Hiçbir sınır uygulanmıyor.
+Because: {reasons}	Nedeni: {reasons}
+Chat	Sohbet
+Models	Modeller
+Privacy	Gizlilik
+Not answered: nothing was loaded, to leave the computer to you.	Yanıtlanmadı: bilgisayar size kalsın diye hiçbir model yüklenmedi.
+Why: {reasons}.	Neden: {reasons}.
+Try again in about {secs} s.	Yaklaşık {secs} sn sonra tekrar deneyin.
+Not answered: no installed model fits right now.	Yanıtlanmadı: şu anda kurulu hiçbir model sığmıyor.
+{detail} (budget {size}).	{detail} (bütçe {size}).
+Open Models	Modelleri aç
+Not answered: the inference backend is missing.	Yanıtlanmadı: çıkarım motoru eksik.
+Not answered: the request failed.	Yanıtlanmadı: istek başarısız oldu.
+Model	Model
+(no model installed; tools still answer)	(kurulu model yok; araçlar yine yanıtlar)
+Ask something. Enter sends, Shift+Enter adds a line.	Bir şey sorun. Enter gönderir, Shift+Enter yeni satır ekler.
+Stop	Durdur
+Send	Gönder
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Saati, bir toplamı ya da bir dosyayı sorun; araç model olmadan hemen yanıtlar.
+Anything else is routed to the smallest installed model that can handle it.	Diğer her şey, bunu yapabilecek en küçük kurulu modele yönlendirilir.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametre · {publisher}
+model card	model kartı
+{size} on disk	diskte {size}
+≈ {size} in memory	≈ bellekte {size}
+Estimated from the file size and the configured context; not yet a measurement.	Dosya boyutu ve yapılandırılmış bağlamdan tahmin edildi; henüz ölçüm değil.
+does not fit right now	şu anda sığmıyor
+Dismiss	Kapat
+Remove	Kaldır
+installed	kurulu
+Download	İndir
+Downloads {size} from the address below and checks its SHA-256 before installing.	{size} aşağıdaki adresten indirilir ve kurulumdan önce SHA-256 doğrulanır.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Şu anda bir model en fazla {budget} kullanabilir (kullanılabilir bellek: {available} / {total}).
+Limited because: {reasons}.	Sınırlı çünkü: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Yüklü: {model} {quant} — {secs} sn boşta.
+Unload now	Şimdi boşalt
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Açık ağırlıklı modeller. İndir'e basana kadar hiçbir şey indirilmez; dosyalar Lumbre veri klasörüne gider.
+Where it runs	Nerede çalışır
+On this computer. There is no account, no telemetry and no cloud service.	Bu bilgisayarda. Hesap, telemetri ve bulut hizmeti yok.
+Network	Ağ
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre, yalnızca istediğiniz bir modeli indirmek için internete bağlanır; adres İndir düğmesinde gösterilir.
+Local API	Yerel API
+Loopback only, protected by a token only your user can read: {path}	Yalnızca loopback, yalnızca sizin kullanıcınızın okuyabildiği bir belirteçle korunur: {path}
+Conversations	Sohbetler
+Plain JSON files in {path}	{path} içinde düz JSON dosyaları
+Stored in {path}	{path} konumunda saklanır
+Files	Dosyalar
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Dosya arama yalnızca dosya adlarını okur ve yalnızca {path} içindeki `search_roots` altında listelenen klasörlerde arar. Varsayılan olarak hiçbiri yapılandırılmamıştır.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · {secs} sn çalışıyor
+The Lumbre daemon is not running	Lumbre daemon çalışmıyor
+Start it	Başlat
+It uses a few megabytes while idle and loads a model only when a request needs one.	Boştayken birkaç megabayt kullanır ve bir model yalnızca bir istek ihtiyaç duyduğunda yüklenir.
+routing	yönlendirme
+loading {model}	{model} yükleniyor
+stopped	durduruldu
+smaller tier	daha küçük kademe
