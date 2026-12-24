@@ -7,8 +7,8 @@ use std::path::PathBuf;
 use std::sync::Arc;
 
 use eframe::egui::{
-    self, vec2, ColorImage, IconData, Image, Sense, Stroke, StrokeKind, TextureHandle, Ui, ViewportCommand,
-    ViewportId, WidgetInfo, WidgetType,
+    self, vec2, ColorImage, IconData, Image, Role, Sense, Stroke, StrokeKind, TextureHandle, Ui,
+    ViewportCommand, ViewportId, WidgetInfo,
 };
 use nodalia_app_icon::{apps::LUMBRE, preference, show_in_system, texts, Style};
 
@@ -83,9 +83,8 @@ impl AppIcon {
                 ui.vertical(|ui| {
                     ui.set_width(SIDE);
                     let (rect, response) = ui.allocate_exact_size(vec2(SIDE, SIDE), Sense::click());
-                    response.widget_info(|| {
-                        WidgetInfo::selected(WidgetType::RadioButton, ui.is_enabled(), on, name)
-                    });
+                    response
+                        .widget_info(|| WidgetInfo::selected(Role::RadioButton, ui.is_enabled(), on, name));
                     Image::from_texture((drawing.id(), rect.size())).paint_at(ui, rect);
                     if on || response.hovered() || response.has_focus() {
                         let visuals = ui.visuals();
