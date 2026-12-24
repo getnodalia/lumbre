@@ -17,7 +17,7 @@ lumbre-api.workspace = true
 lumbre-resources.workspace = true
 # The system language when no locale variable is set (macOS, Windows).
 sys-locale = "0.3"
-eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts", "wayland", "x11", "system_fonts"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "wayland", "x11", "system_fonts"] }
 # Nodalia Design Language: tokens and the egui style built from them.
 nodalia-theme = { git = "https://github.com/getnodalia/nodalia-design", rev = "011120c7b1f10d776bd5383918013b0120861979", features = ["egui"] }
 # The icon in its three drawings, the choice and its control.
