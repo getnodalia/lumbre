@@ -1,0 +1,85 @@
+available memory could not be read	Доступну пам'ять не вдалося визначити
+the system is short of memory	У системі бракує пам'яті
+the system is critically short of memory	У системі критично бракує пам'яті
+a model was just unloaded because memory ran short	Модель щойно вивантажено, бо пам'яті стало замало
+running on battery	Працює від батареї
+battery at {percent} %	Заряд батареї {percent} %
+`{name}` is using {cores} cores	`{name}` використовує ядер: {cores}
+your limit of {size}	Ваш ліміт: {size}
+the system limit of {size} for this session	Системний ліміт для цього сеансу: {size}
+saver mode	режим економії
+New conversation	Нова розмова
+Search conversations	Пошук розмов
+No conversations yet.	Розмов ще немає.
+Nothing matches.	Нічого не знайдено.
+Delete conversation	Видалити розмову
+memory unknown	обсяг пам'яті невідомий
+no model loaded	модель не завантажено
+memory pressure	нестача пам'яті
+critical memory pressure	критична нестача пам'яті
+daemon {size}	демон {size}
+Mode: {mode}	Режим: {mode}
+Automatic	Автоматичний
+Performance	Продуктивність
+Saver	Економія
+Memory available: {available} of {total}	Доступно пам'яті: {available} з {total}
+Budget for a model: {size} ({verdict})	Бюджет для моделі: {size} ({verdict})
+run	запустити
+use a smaller model	використати меншу модель
+wait	зачекати
+No limits apply.	Обмежень немає.
+Because: {reasons}	Причини: {reasons}
+Chat	Чат
+Models	Моделі
+Privacy	Приватність
+Not answered: nothing was loaded, to leave the computer to you.	Не відповіли: нічого не завантажено, щоб комп'ютер лишався у вашому розпорядженні.
+Why: {reasons}.	Чому: {reasons}.
+Try again in about {secs} s.	Спробуйте знову приблизно за {secs} с.
+Not answered: no installed model fits right now.	Не відповіли: зараз жодна встановлена модель не вміщується.
+{detail} (budget {size}).	{detail} (бюджет {size}).
+Open Models	Відкрити моделі
+Not answered: the inference backend is missing.	Не відповіли: бракує рушія виведення.
+Not answered: the request failed.	Не відповіли: запит не виконано.
+Model	Модель
+(no model installed; tools still answer)	(модель не встановлено; інструменти все одно відповідають)
+Ask something. Enter sends, Shift+Enter adds a line.	Запитайте щось. Enter надсилає, Shift+Enter додає рядок.
+Stop	Зупинити
+Send	Надіслати
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Запитайте час, суму або файл, і інструмент відповість одразу, без моделі.
+Anything else is routed to the smallest installed model that can handle it.	Усе інше надсилається найменшій встановленій моделі, яка з цим впорається.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} параметрів · {publisher}
+model card	картка моделі
+{size} on disk	{size} на диску
+≈ {size} in memory	≈ {size} в пам'яті
+Estimated from the file size and the configured context; not yet a measurement.	Оцінка за розміром файлу та налаштованим контекстом; ще не вимірювання.
+does not fit right now	зараз не вміщується
+Dismiss	Закрити
+Remove	Видалити
+installed	встановлено
+Download	Завантажити
+Downloads {size} from the address below and checks its SHA-256 before installing.	Завантажується {size} з адреси нижче; перед встановленням перевіряється SHA-256.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Зараз модель може використати до {budget} (доступно пам'яті: {available} з {total}).
+Limited because: {reasons}.	Обмежено через: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Завантажено: {model} {quant} — простій {secs} с.
+Unload now	Вивантажити зараз
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Моделі з відкритими вагами. Нічого не завантажується, доки ви не натиснете «Завантажити»; файли зберігаються в папку даних Lumbre.
+Where it runs	Де працює
+On this computer. There is no account, no telemetry and no cloud service.	На цьому комп'ютері. Немає облікового запису, телеметрії та хмарного сервісу.
+Network	Мережа
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre підключається до інтернету лише для завантаження моделі, яку ви запросили, з адреси на кнопці «Завантажити».
+Local API	Локальний API
+Loopback only, protected by a token only your user can read: {path}	Лише локальна петля, захищено токеном, який може прочитати лише ваш користувач: {path}
+Conversations	Розмови
+Plain JSON files in {path}	Звичайні файли JSON у {path}
+Stored in {path}	Зберігаються в {path}
+Files	Файли
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Пошук файлів читає лише назви і лише в теках зі списку `search_roots` у {path}. За замовчуванням жодна не налаштована.
+Daemon	Демон
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · працює {secs} с
+The Lumbre daemon is not running	Демон Lumbre не запущено
+Start it	Запустити
+It uses a few megabytes while idle and loads a model only when a request needs one.	У простої він займає кілька мегабайтів і завантажує модель лише тоді, коли її потребує запит.
+routing	маршрутизація
+loading {model}	завантаження {model}
+stopped	зупинено
+smaller tier	менший рівень

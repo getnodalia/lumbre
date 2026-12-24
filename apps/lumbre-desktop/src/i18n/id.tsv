@@ -1,0 +1,85 @@
+available memory could not be read	Memori yang tersedia tidak dapat dibaca
+the system is short of memory	Memori sistem hampir habis
+the system is critically short of memory	Memori sistem sangat hampir habis
+a model was just unloaded because memory ran short	Sebuah model baru saja dibongkar karena memori menipis
+running on battery	Berjalan dengan baterai
+battery at {percent} %	Baterai {percent} %
+`{name}` is using {cores} cores	`{name}` menggunakan {cores} inti
+your limit of {size}	Batas Anda {size}
+the system limit of {size} for this session	Batas sistem {size} untuk sesi ini
+saver mode	mode hemat
+New conversation	Percakapan baru
+Search conversations	Cari percakapan
+No conversations yet.	Belum ada percakapan.
+Nothing matches.	Tidak ada yang cocok.
+Delete conversation	Hapus percakapan
+memory unknown	memori tidak diketahui
+no model loaded	belum ada model yang dimuat
+memory pressure	tekanan memori
+critical memory pressure	tekanan memori kritis
+daemon {size}	daemon {size}
+Mode: {mode}	Mode: {mode}
+Automatic	Otomatis
+Performance	Performa
+Saver	Hemat
+Memory available: {available} of {total}	Memori tersedia: {available} dari {total}
+Budget for a model: {size} ({verdict})	Anggaran untuk model: {size} ({verdict})
+run	jalankan
+use a smaller model	gunakan model yang lebih kecil
+wait	tunggu
+No limits apply.	Tidak ada batasan yang berlaku.
+Because: {reasons}	Karena: {reasons}
+Chat	Obrolan
+Models	Model
+Privacy	Privasi
+Not answered: nothing was loaded, to leave the computer to you.	Tidak dijawab: tidak ada yang dimuat, agar komputer tetap di tangan Anda.
+Why: {reasons}.	Alasan: {reasons}.
+Try again in about {secs} s.	Coba lagi sekitar {secs} detik lagi.
+Not answered: no installed model fits right now.	Tidak dijawab: tidak ada model terpasang yang muat saat ini.
+{detail} (budget {size}).	{detail} (anggaran {size}).
+Open Models	Buka Model
+Not answered: the inference backend is missing.	Tidak dijawab: backend inferensi tidak ada.
+Not answered: the request failed.	Tidak dijawab: permintaan gagal.
+Model	Model
+(no model installed; tools still answer)	(tidak ada model terpasang; alat tetap menjawab)
+Ask something. Enter sends, Shift+Enter adds a line.	Tanyakan sesuatu. Enter untuk kirim, Shift+Enter untuk baris baru.
+Stop	Berhenti
+Send	Kirim
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Tanyakan waktu, penjumlahan, atau berkas, dan alat menjawab seketika tanpa model.
+Anything else is routed to the smallest installed model that can handle it.	Permintaan lain diarahkan ke model terpasang terkecil yang mampu menanganinya.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parameter · {publisher}
+model card	kartu model
+{size} on disk	{size} di disk
+≈ {size} in memory	≈ {size} di memori
+Estimated from the file size and the configured context; not yet a measurement.	Diperkirakan dari ukuran berkas dan konteks yang dikonfigurasi; belum berupa pengukuran.
+does not fit right now	tidak muat saat ini
+Dismiss	Tutup
+Remove	Hapus
+installed	terpasang
+Download	Unduh
+Downloads {size} from the address below and checks its SHA-256 before installing.	Mengunduh {size} dari alamat di bawah dan memeriksa SHA-256 sebelum memasang.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Saat ini sebuah model boleh memakai hingga {budget} (memori tersedia {available} dari {total}).
+Limited because: {reasons}.	Dibatasi karena: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Dimuat: {model} {quant} — diam {secs} dtk.
+Unload now	Bongkar sekarang
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Model bobot terbuka. Tidak ada yang diunduh sebelum Anda menekan Unduh; berkas disimpan di folder data Lumbre.
+Where it runs	Tempat berjalan
+On this computer. There is no account, no telemetry and no cloud service.	Di komputer ini. Tidak ada akun, telemetri, atau layanan cloud.
+Network	Jaringan
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre hanya terhubung ke internet untuk mengunduh model yang Anda minta, dari alamat yang ditampilkan pada tombol Unduh.
+Local API	API lokal
+Loopback only, protected by a token only your user can read: {path}	Hanya loopback, dilindungi token yang hanya bisa dibaca oleh pengguna Anda: {path}
+Conversations	Percakapan
+Plain JSON files in {path}	Berkas JSON biasa di {path}
+Stored in {path}	Disimpan di {path}
+Files	Berkas
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Pencarian berkas hanya membaca nama berkas, dan hanya di folder yang tercantum di `search_roots` dalam {path}. Secara default tidak ada yang dikonfigurasi.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · aktif {secs} dtk
+The Lumbre daemon is not running	Daemon Lumbre tidak berjalan
+Start it	Mulai
+It uses a few megabytes while idle and loads a model only when a request needs one.	Saat diam ia memakai beberapa megabyte dan hanya memuat model ketika sebuah permintaan membutuhkannya.
+routing	perutean
+loading {model}	memuat {model}
+stopped	berhenti
+smaller tier	tingkat lebih kecil

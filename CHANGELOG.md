@@ -18,6 +18,10 @@ The first foundation.
 - Local API v1 on loopback with token authentication and streaming; conversation history with
   search.
 - Desktop app base with the Nodalia Design Language: chat, history, models, privacy.
+- The desktop app follows the system language in the 30 languages of the Nodalia suite
+  (automated translations, not yet reviewed by native speakers). Text from the daemon, such as
+  errors and routing explanations, is still in English.
+- The desktop app draws with Nodalia UI (egui 0.37), for right-to-left and CJK text.
 - `lumbre-code`: overview, file, text and symbol search, diff check and apply, permissioned
   command execution, read-only git.
 - Application icon (Leonardo Torres Quevedo on charcoal) with a Lumbre Código variant, as PNG,

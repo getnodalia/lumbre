@@ -1,0 +1,85 @@
+available memory could not be read	memoria disponibilă nu a putut fi citită
+the system is short of memory	sistemul are puțină memorie
+the system is critically short of memory	sistemul are critic de puțină memorie
+a model was just unloaded because memory ran short	un model a fost descărcat tocmai pentru că memoria s-a epuizat
+running on battery	funcționează pe baterie
+battery at {percent} %	baterie la {percent} %
+`{name}` is using {cores} cores	`{name}` folosește {cores} nuclee
+your limit of {size}	limita ta de {size}
+the system limit of {size} for this session	limita sistemului de {size} pentru această sesiune
+saver mode	mod economisire
+New conversation	Conversație nouă
+Search conversations	Caută conversații
+No conversations yet.	Încă nu există conversații.
+Nothing matches.	Nimic nu corespunde.
+Delete conversation	Șterge conversația
+memory unknown	memorie necunoscută
+no model loaded	niciun model încărcat
+memory pressure	presiune asupra memoriei
+critical memory pressure	presiune critică asupra memoriei
+daemon {size}	daemon {size}
+Mode: {mode}	Mod: {mode}
+Automatic	Automat
+Performance	Performanță
+Saver	Economisire
+Memory available: {available} of {total}	Memorie disponibilă: {available} din {total}
+Budget for a model: {size} ({verdict})	Buget pentru un model: {size} ({verdict})
+run	rulează
+use a smaller model	folosește un model mai mic
+wait	așteaptă
+No limits apply.	Nu se aplică limite.
+Because: {reasons}	Pentru că: {reasons}
+Chat	Chat
+Models	Modele
+Privacy	Confidențialitate
+Not answered: nothing was loaded, to leave the computer to you.	Fără răspuns: nu s-a încărcat nimic, ca să rămână calculatorul la dispoziția ta.
+Why: {reasons}.	Motiv: {reasons}.
+Try again in about {secs} s.	Încearcă din nou peste aproximativ {secs} s.
+Not answered: no installed model fits right now.	Fără răspuns: niciun model instalat nu încape acum.
+{detail} (budget {size}).	{detail} (buget {size}).
+Open Models	Deschide modelele
+Not answered: the inference backend is missing.	Fără răspuns: lipsește motorul de inferență.
+Not answered: the request failed.	Fără răspuns: cererea a eșuat.
+Model	Model
+(no model installed; tools still answer)	(niciun model instalat; uneltele răspund oricum)
+Ask something. Enter sends, Shift+Enter adds a line.	Întreabă ceva. Enter trimite, Shift+Enter adaugă un rând.
+Stop	Oprește
+Send	Trimite
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Cere ora, o sumă sau un fișier și o unealtă răspunde imediat, fără model.
+Anything else is routed to the smallest installed model that can handle it.	Orice altceva este trimis celui mai mic model instalat care poate face față.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametri · {publisher}
+model card	fișa modelului
+{size} on disk	{size} pe disc
+≈ {size} in memory	≈ {size} în memorie
+Estimated from the file size and the configured context; not yet a measurement.	Estimat din dimensiunea fișierului și contextul configurat; încă nu este o măsurătoare.
+does not fit right now	nu încape acum
+Dismiss	Închide
+Remove	Elimină
+installed	instalat
+Download	Descarcă
+Downloads {size} from the address below and checks its SHA-256 before installing.	Descarcă {size} de la adresa de mai jos și verifică SHA-256 înainte de instalare.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Acum un model poate folosi până la {budget} ({available} din {total} memorie disponibilă).
+Limited because: {reasons}.	Limitat pentru că: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Încărcat: {model} {quant} — inactiv de {secs} s.
+Unload now	Eliberează acum
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modele cu greutăți deschise. Nimic nu se descarcă până nu apeși Descarcă; fișierele ajung în dosarul de date Lumbre.
+Where it runs	Unde rulează
+On this computer. There is no account, no telemetry and no cloud service.	Pe acest calculator. Fără cont, fără telemetrie și fără serviciu în cloud.
+Network	Rețea
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre se conectează la internet doar pentru a descărca un model pe care l-ai cerut, de la adresa afișată pe butonul Descarcă.
+Local API	API local
+Loopback only, protected by a token only your user can read: {path}	Doar loopback, protejat printr-un token pe care îl poate citi doar utilizatorul tău: {path}
+Conversations	Conversații
+Plain JSON files in {path}	Fișiere JSON simple în {path}
+Stored in {path}	Salvat în {path}
+Files	Fișiere
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Căutarea fișierelor citește doar numele fișierelor și doar în dosarele listate sub `search_roots` din {path}. Niciunul nu este configurat implicit.
+Daemon	Daemon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · activ de {secs} s
+The Lumbre daemon is not running	Daemonul Lumbre nu rulează
+Start it	Pornește-l
+It uses a few megabytes while idle and loads a model only when a request needs one.	Folosește câțiva megaocteți în repaus și încarcă un model doar când o cerere are nevoie de el.
+routing	rutare
+loading {model}	se încarcă {model}
+stopped	oprit
+smaller tier	nivel mai mic

@@ -1,7 +1,7 @@
 //! Saves a picture of the window, for documentation and visual review.
 //!
 //! `LUMBRE_CAPTURE=/path/shot.bmp lumbre` renders the interface as it really is (live daemon
-//! state included), writes one frame and exits. `LUMBRE_CAPTURE_VIEW=models|privacy` picks the
+//! state included), writes one frame and exits. `LUMBRE_CAPTURE_VIEW=models|privacy|appearance` picks the
 //! view. Not used in normal operation.
 
 use std::io::Write;
@@ -55,7 +55,7 @@ impl Capture {
 
 /// An uncompressed 24-bit BMP: trivial to write and every image tool reads it.
 fn write_bmp(path: &std::path::Path, image: &ColorImage) -> std::io::Result<()> {
-    let [width, height] = image.resolution();
+    let [width, height] = image.size;
     let row = (width * 3).div_ceil(4) * 4;
     let size = 54 + row * height;
     let mut out = Vec::with_capacity(size);
@@ -71,7 +71,7 @@ fn write_bmp(path: &std::path::Path, image: &ColorImage) -> std::io::Result<()> 
     out.extend_from_slice(&[0; 24]);
     // Rows are stored bottom-up, pixels as BGR.
     for y in (0..height).rev() {
-        for pixel in &image.pixels()[y * width..(y + 1) * width] {
+        for pixel in &image.pixels[y * width..(y + 1) * width] {
             out.extend_from_slice(&[pixel.b(), pixel.g(), pixel.r()]);
         }
         out.resize(out.len() + row - width * 3, 0);

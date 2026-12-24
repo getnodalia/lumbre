@@ -1,0 +1,85 @@
+available memory could not be read	dostupnou paměť nebylo možné přečíst
+the system is short of memory	systému dochází paměť
+the system is critically short of memory	systému kriticky dochází paměť
+a model was just unloaded because memory ran short	model byl právě uvolněn, protože došla paměť
+running on battery	běží na baterii
+battery at {percent} %	baterie na {percent} %
+`{name}` is using {cores} cores	`{name}` využívá {cores} jader
+your limit of {size}	váš limit {size}
+the system limit of {size} for this session	systémový limit {size} pro tuto relaci
+saver mode	úsporný režim
+New conversation	Nová konverzace
+Search conversations	Hledat konverzace
+No conversations yet.	Zatím žádné konverzace.
+Nothing matches.	Nic neodpovídá.
+Delete conversation	Smazat konverzaci
+memory unknown	paměť neznámá
+no model loaded	žádný model není načten
+memory pressure	tlak na paměť
+critical memory pressure	kritický tlak na paměť
+daemon {size}	démon {size}
+Mode: {mode}	Režim: {mode}
+Automatic	Automatický
+Performance	Výkon
+Saver	Úsporný
+Memory available: {available} of {total}	Dostupná paměť: {available} z {total}
+Budget for a model: {size} ({verdict})	Rozpočet pro model: {size} ({verdict})
+run	spustit
+use a smaller model	použít menší model
+wait	počkat
+No limits apply.	Žádné limity se neuplatňují.
+Because: {reasons}	Protože: {reasons}
+Chat	Chat
+Models	Modely
+Privacy	Soukromí
+Not answered: nothing was loaded, to leave the computer to you.	Bez odpovědi: nic nebylo načteno, aby počítač zůstal volný.
+Why: {reasons}.	Proč: {reasons}.
+Try again in about {secs} s.	Zkuste to znovu přibližně za {secs} s.
+Not answered: no installed model fits right now.	Bez odpovědi: žádný nainstalovaný model se teď nevejde.
+{detail} (budget {size}).	{detail} (rozpočet {size}).
+Open Models	Otevřít modely
+Not answered: the inference backend is missing.	Bez odpovědi: chybí výpočetní backend.
+Not answered: the request failed.	Bez odpovědi: požadavek selhal.
+Model	Model
+(no model installed; tools still answer)	(žádný model není nainstalován; nástroje odpovídají dál)
+Ask something. Enter sends, Shift+Enter adds a line.	Zeptejte se na cokoli. Enter odešle, Shift+Enter přidá řádek.
+Stop	Zastavit
+Send	Odeslat
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Zeptejte se na čas, součet nebo soubor a nástroj odpoví hned, bez modelu.
+Anything else is routed to the smallest installed model that can handle it.	Vše ostatní se předá nejmenšímu nainstalovanému modelu, který to zvládne.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} parametrů · {publisher}
+model card	karta modelu
+{size} on disk	{size} na disku
+≈ {size} in memory	≈ {size} v paměti
+Estimated from the file size and the configured context; not yet a measurement.	Odhad podle velikosti souboru a nastaveného kontextu; zatím nejde o měření.
+does not fit right now	se teď nevejde
+Dismiss	Zavřít
+Remove	Odebrat
+installed	nainstalováno
+Download	Stáhnout
+Downloads {size} from the address below and checks its SHA-256 before installing.	Stáhne {size} z adresy níže a před instalací ověří SHA-256.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Model teď může použít až {budget} ({available} z {total} paměti k dispozici).
+Limited because: {reasons}.	Omezeno, protože: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Načteno: {model} {quant}, nečinný {secs} s.
+Unload now	Uvolnit nyní
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Modely s otevřenými vahami. Nic se nestahuje, dokud nestisknete Stáhnout; soubory jdou do datové složky Lumbre.
+Where it runs	Kde běží
+On this computer. There is no account, no telemetry and no cloud service.	Na tomto počítači. Žádný účet, žádná telemetrie a žádná cloudová služba.
+Network	Síť
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre se k internetu připojuje jen kvůli stažení modelu, který jste si vyžádali, z adresy uvedené na tlačítku Stáhnout.
+Local API	Místní API
+Loopback only, protected by a token only your user can read: {path}	Pouze loopback, chráněno tokenem, který může číst jen váš uživatel: {path}
+Conversations	Konverzace
+Plain JSON files in {path}	Prosté soubory JSON v {path}
+Stored in {path}	Uloženo v {path}
+Files	Soubory
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Hledání souborů čte jen názvy souborů a jen ve složkách uvedených v `search_roots` v {path}. Ve výchozím stavu žádné nejsou nastaveny.
+Daemon	Démon
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · běží {secs} s
+The Lumbre daemon is not running	Démon Lumbre neběží
+Start it	Spustit jej
+It uses a few megabytes while idle and loads a model only when a request needs one.	V klidu využívá několik megabajtů a model načte, až ho některý požadavek potřebuje.
+routing	směrování
+loading {model}	načítání: {model}
+stopped	zastaveno
+smaller tier	menší úroveň

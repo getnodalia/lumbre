@@ -1,0 +1,85 @@
+available memory could not be read	Доступна меморија није могла да се прочита
+the system is short of memory	Систему недостаје меморије
+the system is critically short of memory	Систему критично недостаје меморије
+a model was just unloaded because memory ran short	Модел је управо уклоњен из меморије јер је меморије понестало
+running on battery	Ради на батерији
+battery at {percent} %	Батерија на {percent} %
+`{name}` is using {cores} cores	`{name}` користи језгра: {cores}
+your limit of {size}	Ваша граница: {size}
+the system limit of {size} for this session	Системска граница од {size} за ову сесију
+saver mode	режим штедње
+New conversation	Нови разговор
+Search conversations	Претражи разговоре
+No conversations yet.	Још нема разговора.
+Nothing matches.	Ништа не одговара.
+Delete conversation	Обриши разговор
+memory unknown	меморија није позната
+no model loaded	ниједан модел није учитан
+memory pressure	притисак на меморију
+critical memory pressure	критичан притисак на меморију
+daemon {size}	демон {size}
+Mode: {mode}	Режим: {mode}
+Automatic	Аутоматски
+Performance	Перформансе
+Saver	Штедња
+Memory available: {available} of {total}	Доступно меморије: {available} од {total}
+Budget for a model: {size} ({verdict})	Буџет за модел: {size} ({verdict})
+run	покрени
+use a smaller model	користи мањи модел
+wait	сачекај
+No limits apply.	Нема ограничења.
+Because: {reasons}	Због: {reasons}
+Chat	Ћаскање
+Models	Модели
+Privacy	Приватност
+Not answered: nothing was loaded, to leave the computer to you.	Без одговора: ништа није учитано, да рачунар остане у вашим рукама.
+Why: {reasons}.	Зашто: {reasons}.
+Try again in about {secs} s.	Покушајте поново за око {secs} с.
+Not answered: no installed model fits right now.	Без одговора: ниједан инсталирани модел тренутно не стаје.
+{detail} (budget {size}).	{detail} (буџет {size}).
+Open Models	Отвори моделе
+Not answered: the inference backend is missing.	Без одговора: недостаје оквир за закључивање.
+Not answered: the request failed.	Без одговора: захтев није успео.
+Model	Модел
+(no model installed; tools still answer)	(нема инсталираног модела; алати и даље одговарају)
+Ask something. Enter sends, Shift+Enter adds a line.	Питајте нешто. Enter шаље, Shift+Enter додаје ред.
+Stop	Заустави
+Send	Пошаљи
+Ask for the time, a sum or a file and a tool answers at once, with no model.	Питајте време, збир или датотеку и алат одговара одмах, без модела.
+Anything else is routed to the smallest installed model that can handle it.	Све остало се шаље најмањем инсталираном моделу који то може да обради.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} параметара · {publisher}
+model card	картица модела
+{size} on disk	{size} на диску
+≈ {size} in memory	≈ {size} у меморији
+Estimated from the file size and the configured context; not yet a measurement.	Процена на основу величине датотеке и подешеног контекста; још није мерење.
+does not fit right now	тренутно не стаје
+Dismiss	Одбаци
+Remove	Уклони
+installed	инсталиран
+Download	Преузми
+Downloads {size} from the address below and checks its SHA-256 before installing.	Преузима се {size} са адресе испод и проверава SHA-256 пре инсталације.
+Right now a model may use up to {budget} ({available} of {total} memory available).	Модел тренутно може да користи до {budget} (доступно меморије: {available} од {total}).
+Limited because: {reasons}.	Ограничено због: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	Учитано: {model} {quant} — неактивно {secs} с.
+Unload now	Избаци одмах
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	Модели с отвореним тежинама. Ништа се не преузима док не притиснете Преузми; датотеке иду у фасциклу са подацима Lumbre.
+Where it runs	Где ради
+On this computer. There is no account, no telemetry and no cloud service.	На овом рачунару. Нема налога, телеметрије ни облачне услуге.
+Network	Мрежа
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre се повезује с интернетом само да преузме модел који сте тражили, са адресе приказане на дугмету Преузми.
+Local API	Локални API
+Loopback only, protected by a token only your user can read: {path}	Само loopback, заштићено токеном који може да чита само ваш корисник: {path}
+Conversations	Разговори
+Plain JSON files in {path}	Обичне JSON датотеке у {path}
+Stored in {path}	Чува се у {path}
+Files	Датотеке
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	Претрага датотека чита само називе и само у фасциклама наведеним под `search_roots` у {path}. Подразумевано ниједна није подешена.
+Daemon	Демон
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · активан {secs} с
+The Lumbre daemon is not running	Lumbre демон није покренут
+Start it	Покрени га
+It uses a few megabytes while idle and loads a model only when a request needs one.	У мировању троши неколико мегабајта и учитава модел тек кад га захтев затражи.
+routing	усмеравање
+loading {model}	учитавање {model}
+stopped	заустављено
+smaller tier	мањи ниво

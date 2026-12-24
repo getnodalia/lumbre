@@ -1,0 +1,85 @@
+available memory could not be read	ხელმისაწვდომი მეხსიერების წაკითხვა ვერ მოხერხდა
+the system is short of memory	სისტემას მეხსიერება აკლია
+the system is critically short of memory	სისტემას კრიტიკულად აკლია მეხსიერება
+a model was just unloaded because memory ran short	მეხსიერების უკმარისობის გამო მოდელი ახლახან გამოიტვირთა
+running on battery	მუშაობს ბატარეაზე
+battery at {percent} %	ბატარეა {percent} %
+`{name}` is using {cores} cores	`{name}` იყენებს {cores} ბირთვს
+your limit of {size}	თქვენი ლიმიტი: {size}
+the system limit of {size} for this session	სისტემის ლიმიტი {size} ამ სესიისთვის
+saver mode	დაზოგვის რეჟიმი
+New conversation	ახალი საუბარი
+Search conversations	საუბრების ძიება
+No conversations yet.	საუბრები ჯერ არ არის.
+Nothing matches.	შესაბამისი არაფერია.
+Delete conversation	საუბრის წაშლა
+memory unknown	მეხსიერება უცნობია
+no model loaded	მოდელი არ არის ჩატვირთული
+memory pressure	მეხსიერების წნეხი
+critical memory pressure	მეხსიერების კრიტიკული წნეხი
+daemon {size}	დემონი {size}
+Mode: {mode}	რეჟიმი: {mode}
+Automatic	ავტომატური
+Performance	მწარმოებლურობა
+Saver	დაზოგვა
+Memory available: {available} of {total}	ხელმისაწვდომი მეხსიერება: {available} {total}-დან
+Budget for a model: {size} ({verdict})	ბიუჯეტი მოდელისთვის: {size} ({verdict})
+run	გაშვება
+use a smaller model	გამოიყენეთ უფრო პატარა მოდელი
+wait	დაელოდეთ
+No limits apply.	ლიმიტები არ მოქმედებს.
+Because: {reasons}	მიზეზი: {reasons}
+Chat	ჩატი
+Models	მოდელები
+Privacy	კონფიდენციალურობა
+Not answered: nothing was loaded, to leave the computer to you.	პასუხი არ გაიცა: არც ერთი მოდელი არ ჩატვირთულა, რომ კომპიუტერი თქვენთვის დარჩეს.
+Why: {reasons}.	მიზეზი: {reasons}.
+Try again in about {secs} s.	სცადეთ ხელახლა დაახლოებით {secs} წამში.
+Not answered: no installed model fits right now.	პასუხი არ გაიცა: ამ წუთში დაინსტალირებული მოდელი ვერ ჩაეტევა.
+{detail} (budget {size}).	{detail} (ბიუჯეტი {size}).
+Open Models	მოდელების გახსნა
+Not answered: the inference backend is missing.	პასუხი არ გაიცა: დასკვნის ბექენდი აკლია.
+Not answered: the request failed.	პასუხი არ გაიცა: მოთხოვნა ჩავარდა.
+Model	მოდელი
+(no model installed; tools still answer)	(მოდელი დაინსტალირებული არ არის; ინსტრუმენტები მაინც პასუხობს)
+Ask something. Enter sends, Shift+Enter adds a line.	დასვით კითხვა. Enter აგზავნის, Shift+Enter ახალ ხაზს ამატებს.
+Stop	გაჩერება
+Send	გაგზავნა
+Ask for the time, a sum or a file and a tool answers at once, with no model.	იკითხეთ დრო, ჯამი ან ფაილი და ინსტრუმენტი მაშინვე უპასუხებს მოდელის გარეშე.
+Anything else is routed to the smallest installed model that can handle it.	ყველა სხვა მოთხოვნა გადაეცემა ყველაზე პატარა დაინსტალირებულ მოდელს, რომელსაც მასთან გაართმევს თავს.
+{tier} · {parameters} parameters · {publisher}	{tier} · {parameters} პარამეტრი · {publisher}
+model card	მოდელის ბარათი
+{size} on disk	{size} დისკზე
+≈ {size} in memory	≈ {size} მეხსიერებაში
+Estimated from the file size and the configured context; not yet a measurement.	შეფასებულია ფაილის ზომისა და კონფიგურირებული კონტექსტის მიხედვით; ჯერ არ არის გაზომვა.
+does not fit right now	ახლა არ ეტევა
+Dismiss	დახურვა
+Remove	წაშლა
+installed	დაინსტალირებულია
+Download	ჩამოტვირთვა
+Downloads {size} from the address below and checks its SHA-256 before installing.	ქვემოთ მითითებული მისამართიდან ჩამოიტვირთება {size} და ინსტალაციამდე მოწმდება SHA-256.
+Right now a model may use up to {budget} ({available} of {total} memory available).	ახლა მოდელს შეუძლია გამოიყენოს მაქსიმუმ {budget} (ხელმისაწვდომი მეხსიერება {available} {total}-დან).
+Limited because: {reasons}.	შეზღუდულია მიზეზით: {reasons}.
+Loaded: {model} {quant} — idle {secs} s.	ჩატვირთულია: {model} {quant} — უმოქმედოდ {secs} წამი.
+Unload now	ახლავე გამოტვირთვა
+Open-weight models. Nothing is downloaded until you press Download; files go to the Lumbre data folder.	ღია წონების მოდელები. არაფერი ჩამოიტვირთება, სანამ არ დააჭერთ ჩამოტვირთვას; ფაილები ინახება Lumbre-ის მონაცემთა საქაღალდეში.
+Where it runs	სად მუშაობს
+On this computer. There is no account, no telemetry and no cloud service.	ამ კომპიუტერზე. ანგარიში, ტელემეტრია და ღრუბლოვანი სერვისი არ არსებობს.
+Network	ქსელი
+Lumbre only connects to the internet to download a model you asked for, from the address shown on the Download button.	Lumbre ინტერნეტთან უკავშირდება მხოლოდ იმ მოდელის ჩამოსატვირთად, რომელსაც თქვენ ითხოვთ, ჩამოტვირთვის ღილაკზე ნაჩვენები მისამართიდან.
+Local API	ლოკალური API
+Loopback only, protected by a token only your user can read: {path}	მხოლოდ loopback, დაცული ტოკენით, რომელსაც მხოლოდ თქვენი მომხმარებელი კითხულობს: {path}
+Conversations	საუბრები
+Plain JSON files in {path}	უბრალო JSON ფაილები {path}-ში
+Stored in {path}	შენახულია {path}-ში
+Files	ფაილები
+File search reads file names only, and only in the folders listed under `search_roots` in {path}. None are configured by default.	ფაილების ძიება კითხულობს მხოლოდ ფაილების სახელებს და მხოლოდ {path}-ში `search_roots`-ის ქვეშ ჩამოთვლილ საქაღალდეებში. ნაგულისხმევად არცერთი არ არის მითითებული.
+Daemon	დემონი
+Lumbre {version} · API {api} · up {secs} s	Lumbre {version} · API {api} · მუშაობს {secs} წამი
+The Lumbre daemon is not running	Lumbre დემონი არ მუშაობს
+Start it	დაწყება
+It uses a few megabytes while idle and loads a model only when a request needs one.	უმოქმედო მდგომარეობაში რამდენიმე მეგაბაიტს იყენებს და მოდელს მხოლოდ მაშინ ტვირთავს, როცა მოთხოვნას ის სჭირდება.
+routing	მარშრუტიზაცია
+loading {model}	იტვირთება {model}
+stopped	შეჩერდა
+smaller tier	უფრო პატარა დონე
