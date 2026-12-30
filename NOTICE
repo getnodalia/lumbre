@@ -10,6 +10,9 @@ each item is fetched at build time or installed and downloaded by the user.
   its `llama-server` program as a worker process. Not bundled in 0.1.
 - Nodalia Design Language (https://github.com/danielmigueltejedor/nodalia-design),
   MIT License. The desktop app takes its `nodalia-theme` crate as a dependency.
+- Nodalia Arco and Nodalia Arco Mono, with their Korean, Arabic and Armenian faces, the typefaces of the desktop app, SIL Open
+  Font License 1.1, by Nodalia contributors. They come from nodalia-design's
+  `nodalia-arco` crate; the licence text is `nodalia_arco::LICENCE`.
 - Rust crates listed in Cargo.lock, under their own licences (checked in CI
   with cargo-deny against the allow-list in deny.toml).
 - Model weights are not part of Lumbre. Each manifest in models/ names the

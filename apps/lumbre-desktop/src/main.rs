@@ -28,6 +28,11 @@ fn main() -> eframe::Result {
         "Lumbre",
         options,
         Box::new(move |creation| {
+            // Nodalia Arco draws the interface; egui's own faces stay behind it.
+            use eframe::egui;
+            let mut fonts = egui::FontDefinitions::default();
+            nodalia_arco::install!(egui, fonts, UI);
+            creation.egui_ctx.set_fonts(fonts);
             // Nodalia Design Language, following the system's light/dark preference. Lumbre's
             // ember accent is not in NDL yet, so it uses the default Nodalia accent for now.
             apply_system(

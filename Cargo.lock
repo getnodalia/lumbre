@@ -1852,6 +1852,7 @@ dependencies = [
  "lumbre-api",
  "lumbre-resources",
  "nodalia-app-icon",
+ "nodalia-arco",
  "nodalia-theme",
  "sys-locale",
 ]
@@ -2080,6 +2081,11 @@ dependencies = [
  "png",
  "windows-sys 0.59.0",
 ]
+
+[[package]]
+name = "nodalia-arco"
+version = "1.301.0"
+source = "git+https://github.com/getnodalia/nodalia-design?rev=3d989dea7be34935298499a29b784ec4d9ae8a40#3d989dea7be34935298499a29b784ec4d9ae8a40"
 
 [[package]]
 name = "nodalia-theme"
